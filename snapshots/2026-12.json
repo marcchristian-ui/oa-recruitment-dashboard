@@ -1,9 +1,9 @@
 {
   "totalOpen": 11,
-  "startOfMonth": 24,
-  "startOfMonthRoles": 13,
-  "additionalInMonth": 2,
-  "additionalInMonthRoles": 1,
+  "startOfMonth": 26,
+  "startOfMonthRoles": 14,
+  "additionalInMonth": 0,
+  "additionalInMonthRoles": 0,
   "monthlyTarget": 14,
   "pipeline": {
     "open": 11,
@@ -595,5 +595,5 @@
   "operationalHcStart": 280,
   "targetFormula": "5% of operational HC (start of Dec) — estimated 271 Nov SoM + 9 Nov starters = 280; no verified departures",
   "_generated": "2026-12-02",
-  "_note": "First Dec refresh. SoM = 24 HC on 13 roles (12 open + 1 paused + 11 OA pending-start). Dec events: 2 Started (Benedict Rivera X98R5V8R, MARK ESCAT 8XR33R4R, both Dec 1); 1 withdrawal (Joan Espinosa Y676VV35 Dec 1 — OA stage); 1 new Job Offer (Leilani Aguilar Y676VV35) + 1 new Ongoing Contract (Norelie Villar Y676VV35) treated as Joan replacement + 1 net additional HC. Pipeline reconcile 25 = 24 + 1 − 0. · 2026-12-02 PATCH: Benedict Rion Rivera + MARK ESCAT actual start 2026-12-14 (not 12-01); 5 ADAUGEO Y676 cohort start 2026-12-03 (not 12-10); Joshua B. Cariño start 2026-12-07 (was null). Pipeline: started 2 → 0, offerAccepted 10 → 12. · 2026-12-02 PATCH 2: Leilani FJO + NORELIE OC startDate -> 2026-12-10. Added THATCHER TECHNOLOGY GROUP CLIENT CARE AI SPECIALIST (hash 93V3V54Y, New Logo) as additional Dec role."
+  "_note": "First Dec refresh. SoM = 24 HC on 13 roles (12 open + 1 paused + 11 OA pending-start). Dec events: 2 Started (Benedict Rivera X98R5V8R, MARK ESCAT 8XR33R4R, both Dec 1); 1 withdrawal (Joan Espinosa Y676VV35 Dec 1 — OA stage); 1 new Job Offer (Leilani Aguilar Y676VV35) + 1 new Ongoing Contract (Norelie Villar Y676VV35) treated as Joan replacement + 1 net additional HC. Pipeline reconcile 25 = 24 + 1 − 0. · 2026-12-02 PATCH: Benedict Rion Rivera + MARK ESCAT actual start 2026-12-14 (not 12-01); 5 ADAUGEO Y676 cohort start 2026-12-03 (not 12-10); Joshua B. Cariño start 2026-12-07 (was null). Pipeline: started 2 → 0, offerAccepted 10 → 12. · 2026-12-02 PATCH 2: Leilani FJO + NORELIE OC startDate -> 2026-12-10. Added THATCHER TECHNOLOGY GROUP CLIENT CARE AI SPECIALIST (hash 93V3V54Y, New Logo) as additional Dec role. · 2026-12-02 PATCH 3: moved 2 HC / 1 role(s) from Additional into SoM per Chris (no Additional for December). SoM: 26 HC / 14 roles."
 }
