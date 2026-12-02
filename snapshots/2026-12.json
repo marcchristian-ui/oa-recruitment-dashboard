@@ -1,16 +1,16 @@
 {
-  "totalOpen": 10,
+  "totalOpen": 11,
   "startOfMonth": 24,
   "startOfMonthRoles": 13,
-  "additionalInMonth": 1,
-  "additionalInMonthRoles": 0,
+  "additionalInMonth": 2,
+  "additionalInMonthRoles": 1,
   "monthlyTarget": 14,
   "pipeline": {
-    "open": 10,
+    "open": 11,
     "forJobOffer": 1,
     "ongoingContract": 1,
-    "offerAccepted": 10,
-    "started": 2,
+    "offerAccepted": 12,
+    "started": 0,
     "paused": 1
   },
   "pausedRoles": [
@@ -33,10 +33,10 @@
       "headcount": 1,
       "openedDate": "2026-09-02",
       "offerDate": "2026-12-01",
-      "startDate": "2026-12-01",
+      "startDate": "2026-12-14",
       "timeToHire": 90,
-      "timeToFill": 90,
-      "stage": "Started",
+      "timeToFill": 103,
+      "stage": "Offer Accepted",
       "type": "Ramp",
       "candidate": "Benedict Rion Rivera",
       "jobHash": "X98R5V8R",
@@ -48,10 +48,10 @@
       "headcount": 1,
       "openedDate": "2026-10-27",
       "offerDate": "2026-12-01",
-      "startDate": "2026-12-01",
+      "startDate": "2026-12-14",
       "timeToHire": 35,
-      "timeToFill": 35,
-      "stage": "Started",
+      "timeToFill": 48,
+      "stage": "Offer Accepted",
       "type": "Ramp",
       "candidate": "MARK ESCAT",
       "jobHash": "8XR33R4R",
@@ -123,9 +123,9 @@
       "headcount": 1,
       "openedDate": "2026-10-09",
       "offerDate": "2026-10-23",
-      "startDate": "2026-12-10",
+      "startDate": "2026-12-03",
       "timeToHire": 14,
-      "timeToFill": null,
+      "timeToFill": 55,
       "stage": "Offer Accepted",
       "type": "Ramp",
       "candidate": "John Paul Bucao Delaraga",
@@ -138,9 +138,9 @@
       "headcount": 1,
       "openedDate": "2026-10-09",
       "offerDate": "2026-10-23",
-      "startDate": "2026-12-10",
+      "startDate": "2026-12-03",
       "timeToHire": 14,
-      "timeToFill": null,
+      "timeToFill": 55,
       "stage": "Offer Accepted",
       "type": "Ramp",
       "candidate": "Mary Grace Vedana",
@@ -153,9 +153,9 @@
       "headcount": 1,
       "openedDate": "2026-10-09",
       "offerDate": "2026-10-23",
-      "startDate": "2026-12-10",
+      "startDate": "2026-12-03",
       "timeToHire": 14,
-      "timeToFill": null,
+      "timeToFill": 55,
       "stage": "Offer Accepted",
       "type": "Ramp",
       "candidate": "Braille Gonzales",
@@ -168,9 +168,9 @@
       "headcount": 1,
       "openedDate": "2026-10-09",
       "offerDate": "2026-10-23",
-      "startDate": "2026-12-10",
+      "startDate": "2026-12-03",
       "timeToHire": 14,
-      "timeToFill": null,
+      "timeToFill": 55,
       "stage": "Offer Accepted",
       "type": "Ramp",
       "candidate": "Mayce Besin Tomenio",
@@ -183,9 +183,9 @@
       "headcount": 1,
       "openedDate": "2026-10-09",
       "offerDate": "2026-10-23",
-      "startDate": "2026-12-10",
+      "startDate": "2026-12-03",
       "timeToHire": 14,
-      "timeToFill": null,
+      "timeToFill": 55,
       "stage": "Offer Accepted",
       "type": "Ramp",
       "candidate": "Nonelyn Alejandro",
@@ -198,9 +198,9 @@
       "headcount": 1,
       "openedDate": "2026-11-06",
       "offerDate": "2026-11-19",
-      "startDate": null,
+      "startDate": "2026-12-07",
       "timeToHire": 13,
-      "timeToFill": null,
+      "timeToFill": 31,
       "stage": "Offer Accepted",
       "type": "Backfill",
       "candidate": "Joshua B. Cariño",
@@ -219,7 +219,8 @@
       "type": "Ramp",
       "candidate": "Leilani D.P. Aguilar",
       "jobHash": "Y676VV35",
-      "jobHC": 13
+      "jobHC": 13,
+      "startDate": "2026-12-10"
     }
   ],
   "ongoingContractRoles": [
@@ -233,7 +234,8 @@
       "type": "Ramp",
       "candidate": "NORELIE D. VILLAR",
       "jobHash": "Y676VV35",
-      "jobHC": 13
+      "jobHC": 13,
+      "startDate": "2026-12-10"
     }
   ],
   "withdrawals": [
@@ -260,7 +262,7 @@
       "opened": "2026-09-02",
       "days": 91,
       "type": "Ramp",
-      "status": "won-in-month",
+      "status": "oa-pending-start",
       "hash": "X98R5V8R"
     },
     {
@@ -310,7 +312,7 @@
       "opened": "2026-10-27",
       "days": 36,
       "type": "Ramp",
-      "status": "won-in-month",
+      "status": "oa-pending-start",
       "hash": "8XR33R4R"
     },
     {
@@ -382,6 +384,16 @@
       "type": "Backfill",
       "status": "oa-pending-start",
       "hash": "W3957Y66"
+    },
+    {
+      "hash": "93V3V54Y",
+      "client": "THATCHER TECHNOLOGY GROUP",
+      "role": "CLIENT CARE AI SPECIALIST",
+      "headcount": 1,
+      "type": "New Logo",
+      "opened": "2026-12-02",
+      "days": 0,
+      "status": "active"
     }
   ],
   "business": {
@@ -412,6 +424,14 @@
         "days": 13,
         "headcount": 2,
         "hash": "5W783R6R"
+      },
+      {
+        "jobHash": "93V3V54Y",
+        "client": "THATCHER TECHNOLOGY GROUP",
+        "role": "CLIENT CARE AI SPECIALIST",
+        "headcount": 1,
+        "opened": "2026-12-02",
+        "days": 0
       }
     ],
     "rampJobs": [
@@ -481,7 +501,7 @@
         "hash": "5W7984R3"
       }
     ],
-    "newLogoCount": 5,
+    "newLogoCount": 6,
     "rampCount": 16,
     "backfillCount": 4
   },
@@ -489,7 +509,7 @@
     "avgNewLogo": 27,
     "avgRamp": 52,
     "avgBackfill": 42,
-    "fresh": 3,
+    "fresh": 4,
     "normal": 0,
     "aging": 3,
     "critical": 1,
@@ -556,6 +576,15 @@
         "days": 12,
         "headcount": 1,
         "hash": "Y677VVX5"
+      },
+      {
+        "jobHash": "93V3V54Y",
+        "client": "THATCHER TECHNOLOGY GROUP",
+        "role": "CLIENT CARE AI SPECIALIST",
+        "headcount": 1,
+        "openedDate": "2026-12-02",
+        "days": 0,
+        "type": "New Logo"
       }
     ]
   },
@@ -566,5 +595,5 @@
   "operationalHcStart": 280,
   "targetFormula": "5% of operational HC (start of Dec) — estimated 271 Nov SoM + 9 Nov starters = 280; no verified departures",
   "_generated": "2026-12-02",
-  "_note": "First Dec refresh. SoM = 24 HC on 13 roles (12 open + 1 paused + 11 OA pending-start). Dec events: 2 Started (Benedict Rivera X98R5V8R, MARK ESCAT 8XR33R4R, both Dec 1); 1 withdrawal (Joan Espinosa Y676VV35 Dec 1 — OA stage); 1 new Job Offer (Leilani Aguilar Y676VV35) + 1 new Ongoing Contract (Norelie Villar Y676VV35) treated as Joan replacement + 1 net additional HC. Pipeline reconcile 25 = 24 + 1 − 0."
+  "_note": "First Dec refresh. SoM = 24 HC on 13 roles (12 open + 1 paused + 11 OA pending-start). Dec events: 2 Started (Benedict Rivera X98R5V8R, MARK ESCAT 8XR33R4R, both Dec 1); 1 withdrawal (Joan Espinosa Y676VV35 Dec 1 — OA stage); 1 new Job Offer (Leilani Aguilar Y676VV35) + 1 new Ongoing Contract (Norelie Villar Y676VV35) treated as Joan replacement + 1 net additional HC. Pipeline reconcile 25 = 24 + 1 − 0. · 2026-12-02 PATCH: Benedict Rion Rivera + MARK ESCAT actual start 2026-12-14 (not 12-01); 5 ADAUGEO Y676 cohort start 2026-12-03 (not 12-10); Joshua B. Cariño start 2026-12-07 (was null). Pipeline: started 2 → 0, offerAccepted 10 → 12. · 2026-12-02 PATCH 2: Leilani FJO + NORELIE OC startDate -> 2026-12-10. Added THATCHER TECHNOLOGY GROUP CLIENT CARE AI SPECIALIST (hash 93V3V54Y, New Logo) as additional Dec role."
 }
