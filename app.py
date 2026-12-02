@@ -29,6 +29,10 @@ PAYLOAD_CACHE_PATH = Path(__file__).parent / "data" / "dashboard_payload.json"
 PAYLOAD_CACHE_MAX_AGE_HOURS = 48
 
 
+# Build marker — bumping this forces Streamlit Cloud to restart the container
+# on the next push, which flushes _load_cached_payload for all active sessions.
+_BUILD_MARKER = "2026-12-02-dec-lock"
+
 @st.cache_data(ttl=600, show_spinner=False)
 def _load_cached_payload(mtime_key: float):
     """Return (payload, months, default_sel, built_at_iso) from the pre-built JSON,
@@ -177,8 +181,17 @@ def _logo_data_uri() -> str:
             return f"data:{mime};base64,{b64}"
     return ""
 
+def _weekly_updates() -> list:
+    """Weekly Hiring Update emails saved as data/weekly_hiring_update/YYYY-MM-DD.html (newest first)."""
+    wdir = Path(__file__).parent / "data" / "weekly_hiring_update"
+    out = []
+    for p in sorted(wdir.glob("*.html"), reverse=True):
+        out.append({"date": p.stem, "html": p.read_text(encoding="utf-8")})
+    return out
+
 html = (
     template
+    .replace("__WEEKLY_JSON__", json.dumps(_weekly_updates()))
     .replace("__DATA_JSON__", json.dumps(payload))
     .replace("__MONTHS__", json.dumps(months))
     .replace("__SEL__", json.dumps(default_sel))
