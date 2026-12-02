@@ -1,0 +1,570 @@
+{
+  "totalOpen": 10,
+  "startOfMonth": 24,
+  "startOfMonthRoles": 13,
+  "additionalInMonth": 1,
+  "additionalInMonthRoles": 0,
+  "monthlyTarget": 14,
+  "pipeline": {
+    "open": 10,
+    "forJobOffer": 1,
+    "ongoingContract": 1,
+    "offerAccepted": 10,
+    "started": 2,
+    "paused": 1
+  },
+  "pausedRoles": [
+    {
+      "client": "C3 INGENUITY",
+      "role": "HUBSPOT CRM COORDINATOR",
+      "headcount": 1,
+      "openedDate": "2026-09-23",
+      "pausedDate": "2026-11-09",
+      "type": "Ramp",
+      "reason": "Client paused the requirement (Manatal status=On-Hold)",
+      "jobHash": "V68R7378"
+    }
+  ],
+  "closedLostRoles": [],
+  "closedWon": [
+    {
+      "client": "MIRION (NUCMED)",
+      "role": "BILLING ANALYST",
+      "headcount": 1,
+      "openedDate": "2026-09-02",
+      "offerDate": "2026-12-01",
+      "startDate": "2026-12-01",
+      "timeToHire": 90,
+      "timeToFill": 90,
+      "stage": "Started",
+      "type": "Ramp",
+      "candidate": "Benedict Rion Rivera",
+      "jobHash": "X98R5V8R",
+      "jobHC": 1
+    },
+    {
+      "client": "MIRION (NUCMED)",
+      "role": "BILLING ANALYST",
+      "headcount": 1,
+      "openedDate": "2026-10-27",
+      "offerDate": "2026-12-01",
+      "startDate": "2026-12-01",
+      "timeToHire": 35,
+      "timeToFill": 35,
+      "stage": "Started",
+      "type": "Ramp",
+      "candidate": "MARK ESCAT",
+      "jobHash": "8XR33R4R",
+      "jobHC": 1
+    },
+    {
+      "client": "MIRION (NUCMED)",
+      "role": "BILLING ANALYST (req 5W7984R3)",
+      "headcount": 1,
+      "openedDate": "2026-11-09",
+      "offerDate": "2026-11-18",
+      "startDate": "2027-01-07",
+      "timeToHire": 9,
+      "timeToFill": null,
+      "stage": "Offer Accepted",
+      "type": "Backfill",
+      "candidate": "Clariza Sogador",
+      "jobHash": "5W7984R3",
+      "jobHC": 1
+    },
+    {
+      "client": "ADAUGEO",
+      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
+      "headcount": 1,
+      "openedDate": "2026-10-09",
+      "offerDate": "2026-10-23",
+      "startDate": "2026-12-10",
+      "timeToHire": 14,
+      "timeToFill": 51,
+      "stage": "Offer Accepted",
+      "type": "Ramp",
+      "candidate": "Carla Ross Darwin",
+      "jobHash": "Y676VV35",
+      "jobHC": 13
+    },
+    {
+      "client": "ADAUGEO",
+      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
+      "headcount": 1,
+      "openedDate": "2026-10-09",
+      "offerDate": "2026-10-23",
+      "startDate": "2026-12-03",
+      "timeToHire": 14,
+      "timeToFill": -4,
+      "stage": "Offer Accepted",
+      "type": "Ramp",
+      "candidate": "JINO FERNANDEZ",
+      "jobHash": "Y676VV35",
+      "jobHC": 13
+    },
+    {
+      "client": "ADAUGEO",
+      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
+      "headcount": 1,
+      "openedDate": "2026-10-09",
+      "offerDate": "2026-10-23",
+      "startDate": "2026-12-03",
+      "timeToHire": 14,
+      "timeToFill": null,
+      "stage": "Offer Accepted",
+      "type": "Ramp",
+      "candidate": "Renaliza B. Pavo",
+      "jobHash": "Y676VV35",
+      "jobHC": 13
+    },
+    {
+      "client": "ADAUGEO",
+      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
+      "headcount": 1,
+      "openedDate": "2026-10-09",
+      "offerDate": "2026-10-23",
+      "startDate": "2026-12-10",
+      "timeToHire": 14,
+      "timeToFill": null,
+      "stage": "Offer Accepted",
+      "type": "Ramp",
+      "candidate": "John Paul Bucao Delaraga",
+      "jobHash": "Y676VV35",
+      "jobHC": 13
+    },
+    {
+      "client": "ADAUGEO",
+      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
+      "headcount": 1,
+      "openedDate": "2026-10-09",
+      "offerDate": "2026-10-23",
+      "startDate": "2026-12-10",
+      "timeToHire": 14,
+      "timeToFill": null,
+      "stage": "Offer Accepted",
+      "type": "Ramp",
+      "candidate": "Mary Grace Vedana",
+      "jobHash": "Y676VV35",
+      "jobHC": 13
+    },
+    {
+      "client": "ADAUGEO",
+      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
+      "headcount": 1,
+      "openedDate": "2026-10-09",
+      "offerDate": "2026-10-23",
+      "startDate": "2026-12-10",
+      "timeToHire": 14,
+      "timeToFill": null,
+      "stage": "Offer Accepted",
+      "type": "Ramp",
+      "candidate": "Braille Gonzales",
+      "jobHash": "Y676VV35",
+      "jobHC": 13
+    },
+    {
+      "client": "ADAUGEO",
+      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
+      "headcount": 1,
+      "openedDate": "2026-10-09",
+      "offerDate": "2026-10-23",
+      "startDate": "2026-12-10",
+      "timeToHire": 14,
+      "timeToFill": null,
+      "stage": "Offer Accepted",
+      "type": "Ramp",
+      "candidate": "Mayce Besin Tomenio",
+      "jobHash": "Y676VV35",
+      "jobHC": 13
+    },
+    {
+      "client": "ADAUGEO",
+      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
+      "headcount": 1,
+      "openedDate": "2026-10-09",
+      "offerDate": "2026-10-23",
+      "startDate": "2026-12-10",
+      "timeToHire": 14,
+      "timeToFill": null,
+      "stage": "Offer Accepted",
+      "type": "Ramp",
+      "candidate": "Nonelyn Alejandro",
+      "jobHash": "Y676VV35",
+      "jobHC": 13
+    },
+    {
+      "client": "DEMAND BRIDGE",
+      "role": "INTEGRATION ENGINEER",
+      "headcount": 1,
+      "openedDate": "2026-11-06",
+      "offerDate": "2026-11-19",
+      "startDate": null,
+      "timeToHire": 13,
+      "timeToFill": null,
+      "stage": "Offer Accepted",
+      "type": "Backfill",
+      "candidate": "Joshua B. Cariño",
+      "jobHash": "W3957Y66",
+      "jobHC": 1
+    }
+  ],
+  "inOfferRoles": [
+    {
+      "client": "ADAUGEO",
+      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
+      "headcount": 1,
+      "openedDate": "2026-10-09",
+      "offerDate": "2026-12-01",
+      "stage": "Job Offer",
+      "type": "Ramp",
+      "candidate": "Leilani D.P. Aguilar",
+      "jobHash": "Y676VV35",
+      "jobHC": 13
+    }
+  ],
+  "ongoingContractRoles": [
+    {
+      "client": "ADAUGEO",
+      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
+      "headcount": 1,
+      "openedDate": "2026-10-09",
+      "offerDate": "2026-12-01",
+      "stage": "Ongoing Contract",
+      "type": "Ramp",
+      "candidate": "NORELIE D. VILLAR",
+      "jobHash": "Y676VV35",
+      "jobHC": 13
+    }
+  ],
+  "withdrawals": [
+    {
+      "client": "ADAUGEO",
+      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
+      "headcount": 1,
+      "openedDate": "2026-10-09",
+      "offerDate": "2026-10-23",
+      "withdrawnDate": "2026-12-01",
+      "priorStage": "Offer Accepted",
+      "type": "Ramp",
+      "candidate": "Joan Espinosa",
+      "reason": "Candidate withdrew after accepting offer",
+      "jobHash": "Y676VV35",
+      "jobHC": 13
+    }
+  ],
+  "somCarryOver": [
+    {
+      "client": "MIRION (NUCMED)",
+      "role": "BILLING ANALYST",
+      "headcount": 1,
+      "opened": "2026-09-02",
+      "days": 91,
+      "type": "Ramp",
+      "status": "won-in-month",
+      "hash": "X98R5V8R"
+    },
+    {
+      "client": "GAVBIZ LTD",
+      "role": "PART-TIME E-COMMERCE SPECIALIST",
+      "headcount": 1,
+      "opened": "2026-09-22",
+      "days": 71,
+      "type": "Backfill",
+      "status": "active",
+      "hash": "5W8XW6R3"
+    },
+    {
+      "client": "ADAUGEO",
+      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION (2 of 7 HC still open)",
+      "headcount": 2,
+      "opened": "2026-10-06",
+      "days": 57,
+      "type": "Ramp",
+      "status": "active",
+      "hash": "5W8593W3"
+    },
+    {
+      "client": "PARISA WANG",
+      "role": "CREATOR PARTNERSHIPS & PR COORDINATOR",
+      "headcount": 2,
+      "opened": "2026-10-09",
+      "days": 54,
+      "type": "New Logo",
+      "status": "active",
+      "hash": "V68579W6"
+    },
+    {
+      "client": "BLUESKY",
+      "role": "SOCIAL MEDIA SPECIALIST & COPYWRITER",
+      "headcount": 1,
+      "opened": "2026-10-16",
+      "days": 47,
+      "type": "Ramp",
+      "status": "active",
+      "hash": "X97956W3"
+    },
+    {
+      "client": "MIRION (NUCMED)",
+      "role": "BILLING ANALYST",
+      "headcount": 1,
+      "opened": "2026-10-27",
+      "days": 36,
+      "type": "Ramp",
+      "status": "won-in-month",
+      "hash": "8XR33R4R"
+    },
+    {
+      "client": "JCPS MECHANICAL",
+      "role": "SENIOR MECHANICAL BUILDING SERVICES ENGINEER",
+      "headcount": 1,
+      "opened": "2026-11-19",
+      "days": 13,
+      "type": "New Logo",
+      "status": "active",
+      "hash": "RYW93R7R"
+    },
+    {
+      "client": "JCPS MECHANICAL",
+      "role": "JUNIOR MECHANICAL BUILDING SERVICES ENGINEER",
+      "headcount": 2,
+      "opened": "2026-11-19",
+      "days": 13,
+      "type": "New Logo",
+      "status": "active",
+      "hash": "5W783R6R"
+    },
+    {
+      "client": "MIRION (NUCMED)",
+      "role": "BILLING ANALYST",
+      "headcount": 1,
+      "opened": "2026-11-20",
+      "days": 12,
+      "type": "Backfill",
+      "status": "active",
+      "hash": "Y677VVX5"
+    },
+    {
+      "client": "C3 INGENUITY",
+      "role": "HUBSPOT CRM COORDINATOR",
+      "headcount": 1,
+      "opened": "2026-09-23",
+      "days": 70,
+      "type": "Ramp",
+      "status": "paused",
+      "hash": "V68R7378"
+    },
+    {
+      "client": "ADAUGEO",
+      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
+      "headcount": 13,
+      "opened": "2026-10-09",
+      "days": 54,
+      "type": "Ramp",
+      "status": "active",
+      "hash": "Y676VV35"
+    },
+    {
+      "client": "MIRION (NUCMED)",
+      "role": "BILLING ANALYST (req 5W7984R3)",
+      "headcount": 1,
+      "opened": "2026-11-10",
+      "days": 22,
+      "type": "Backfill",
+      "status": "oa-pending-start",
+      "hash": "5W7984R3"
+    },
+    {
+      "client": "DEMAND BRIDGE",
+      "role": "INTEGRATION ENGINEER",
+      "headcount": 1,
+      "opened": "2026-11-06",
+      "days": 26,
+      "type": "Backfill",
+      "status": "oa-pending-start",
+      "hash": "W3957Y66"
+    }
+  ],
+  "business": {
+    "newLogoJobs": [
+      {
+        "role": "CREATOR PARTNERSHIPS & PR COORDINATOR",
+        "client": "PARISA WANG",
+        "type": "New Logo",
+        "opened": "2026-10-09",
+        "days": 54,
+        "headcount": 2,
+        "hash": "V68579W6"
+      },
+      {
+        "role": "SENIOR MECHANICAL BUILDING SERVICES ENGINEER",
+        "client": "JCPS MECHANICAL",
+        "type": "New Logo",
+        "opened": "2026-11-19",
+        "days": 13,
+        "headcount": 1,
+        "hash": "RYW93R7R"
+      },
+      {
+        "role": "JUNIOR MECHANICAL BUILDING SERVICES ENGINEER",
+        "client": "JCPS MECHANICAL",
+        "type": "New Logo",
+        "opened": "2026-11-19",
+        "days": 13,
+        "headcount": 2,
+        "hash": "5W783R6R"
+      }
+    ],
+    "rampJobs": [
+      {
+        "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION (2 of 7 HC still open)",
+        "client": "ADAUGEO",
+        "type": "Ramp",
+        "opened": "2026-10-06",
+        "days": 57,
+        "headcount": 2,
+        "hash": "5W8593W3"
+      },
+      {
+        "role": "SOCIAL MEDIA SPECIALIST & COPYWRITER",
+        "client": "BLUESKY",
+        "type": "Ramp",
+        "opened": "2026-10-16",
+        "days": 47,
+        "headcount": 1,
+        "hash": "X97956W3"
+      },
+      {
+        "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION (reopened via Joan withdrawal)",
+        "client": "ADAUGEO",
+        "type": "Ramp",
+        "opened": "2026-10-09",
+        "days": 54,
+        "headcount": 13,
+        "hash": "Y676VV35"
+      }
+    ],
+    "backfillJobs": [
+      {
+        "role": "PART-TIME E-COMMERCE SPECIALIST",
+        "client": "GAVBIZ LTD",
+        "type": "Backfill",
+        "opened": "2026-09-22",
+        "days": 71,
+        "headcount": 1,
+        "hash": "5W8XW6R3"
+      },
+      {
+        "role": "BILLING ANALYST",
+        "client": "MIRION (NUCMED)",
+        "type": "Backfill",
+        "opened": "2026-11-20",
+        "days": 12,
+        "headcount": 1,
+        "hash": "Y677VVX5"
+      },
+      {
+        "role": "INTEGRATION ENGINEER",
+        "client": "DEMAND BRIDGE",
+        "type": "Backfill",
+        "opened": "2026-11-06",
+        "days": 26,
+        "headcount": 1,
+        "hash": "W3957Y66"
+      },
+      {
+        "role": "BILLING ANALYST (req 5W7984R3)",
+        "client": "MIRION (NUCMED)",
+        "type": "Backfill",
+        "opened": "2026-11-10",
+        "days": 22,
+        "headcount": 1,
+        "hash": "5W7984R3"
+      }
+    ],
+    "newLogoCount": 5,
+    "rampCount": 16,
+    "backfillCount": 4
+  },
+  "aging": {
+    "avgNewLogo": 27,
+    "avgRamp": 52,
+    "avgBackfill": 42,
+    "fresh": 3,
+    "normal": 0,
+    "aging": 3,
+    "critical": 1,
+    "jobs": [
+      {
+        "role": "PART-TIME E-COMMERCE SPECIALIST",
+        "client": "GAVBIZ LTD",
+        "type": "Backfill",
+        "opened": "2026-09-22",
+        "days": 71,
+        "headcount": 1,
+        "hash": "5W8XW6R3"
+      },
+      {
+        "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION (2 of 7 HC still open)",
+        "client": "ADAUGEO",
+        "type": "Ramp",
+        "opened": "2026-10-06",
+        "days": 57,
+        "headcount": 2,
+        "hash": "5W8593W3"
+      },
+      {
+        "role": "CREATOR PARTNERSHIPS & PR COORDINATOR",
+        "client": "PARISA WANG",
+        "type": "New Logo",
+        "opened": "2026-10-09",
+        "days": 54,
+        "headcount": 2,
+        "hash": "V68579W6"
+      },
+      {
+        "role": "SOCIAL MEDIA SPECIALIST & COPYWRITER",
+        "client": "BLUESKY",
+        "type": "Ramp",
+        "opened": "2026-10-16",
+        "days": 47,
+        "headcount": 1,
+        "hash": "X97956W3"
+      },
+      {
+        "role": "SENIOR MECHANICAL BUILDING SERVICES ENGINEER",
+        "client": "JCPS MECHANICAL",
+        "type": "New Logo",
+        "opened": "2026-11-19",
+        "days": 13,
+        "headcount": 1,
+        "hash": "RYW93R7R"
+      },
+      {
+        "role": "JUNIOR MECHANICAL BUILDING SERVICES ENGINEER",
+        "client": "JCPS MECHANICAL",
+        "type": "New Logo",
+        "opened": "2026-11-19",
+        "days": 13,
+        "headcount": 2,
+        "hash": "5W783R6R"
+      },
+      {
+        "role": "BILLING ANALYST",
+        "client": "MIRION (NUCMED)",
+        "type": "Backfill",
+        "opened": "2026-11-20",
+        "days": 12,
+        "headcount": 1,
+        "hash": "Y677VVX5"
+      }
+    ]
+  },
+  "avgTimeToHire": 62,
+  "avgTimeToFill": 62,
+  "activeRequisitions": 25,
+  "activeRequisitionsRoles": 13,
+  "operationalHcStart": 280,
+  "targetFormula": "5% of operational HC (start of Dec) — estimated 271 Nov SoM + 9 Nov starters = 280; no verified departures",
+  "_generated": "2026-12-02",
+  "_note": "First Dec refresh. SoM = 24 HC on 13 roles (12 open + 1 paused + 11 OA pending-start). Dec events: 2 Started (Benedict Rivera X98R5V8R, MARK ESCAT 8XR33R4R, both Dec 1); 1 withdrawal (Joan Espinosa Y676VV35 Dec 1 — OA stage); 1 new Job Offer (Leilani Aguilar Y676VV35) + 1 new Ongoing Contract (Norelie Villar Y676VV35) treated as Joan replacement + 1 net additional HC. Pipeline reconcile 25 = 24 + 1 − 0."
+}

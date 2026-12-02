@@ -1,9 +1,9 @@
 {
- "_generated": "2026-11-25",
- "_source": "snapshots/2026-01.json..2026-11.json + Manatal matches API (updated_at >= 2026-01-01, stages 381877/381880/381881/381882/384349/1897035/388313/381903/342714 filtered client-side). 2026-11 role accounting counts 11 new win(s), excluding 10 carry-forward row(s) already won in an earlier month and 0 intra-month duplicate row(s).",
+ "_generated": "2026-12-02",
+ "_source": "snapshots/2026-01.json..2026-12.json + Manatal matches API delta (updated_at >= 2026-11-25 for Dec rows). 2026-12 is a lightweight increment on top of the Nov 27 cache baseline; full rebuild deferred until mid-month.",
  "_methodology": "MONOTONIC FUNNEL (rank roll-up). Stage ranks: Initial Interview=1, Client Endorsement=2, Client Interview=3, Job Offer=4, Offer Accepted/Ongoing Contract=5, Started=6, Failed=0. Each match at rank K emits events for ranks 1..K dated by: r1 interview_at, r2 submitted_at, r3 interview_at, r4 offer_at, r5 offer_at (fallback hired_at), r6 updated_at. Each falls back to updated_at when null. For month M and rank R, a candidate is counted if they have any rank>=R event in M. YTD totals are unique candidates by max rank reached. EXCLUSIONS: (a) OA internal orgs 599280/1619851; (b) EVERGREEN org 1560151; (c) position_name contains 'POOLING'; (d) 10 EXCLUDE_HASHES per manatal/constants.py. Position type comes from Manatal custom_fields.justification (NEW LOGO / NEW REQUIREMENT -> New Logo, RAMP -> Ramp, BACKFILL -> Backfill).",
  "_schema": {
-  "monthly[]": "Per-month funnel counts (interviews/endorsed/clientPass/offers/hires/starts), conversion percentages, TTF and role-flow fields from that month's snapshot. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero.",
+  "monthly[]": "Per-month funnel counts (interviews/endorsed/clientPass/offers/hires/starts), conversion percentages, TTF and role-flow fields from that month's snapshot. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero. The newest row may carry partial=true with daysElapsed/daysInMonth when the month is still in progress; its counts are not comparable to the closed months. A row may also carry roleDataPending=true, meaning that month has no snapshot yet: its funnel counts are real but its role-accounting cells (rolesFilled/newOpens/filled/lost/paused/monthlyTarget/avgTtf/medianTtf) are null = unknown, and must not be read as zero.",
   "ytdTotals": "Unique candidates reaching each rank across the full period.",
   "overallConversion": "YTD conversion percentages computed from ytdTotals.",
   "kpiSnapshot": "KPI vs target keyed by metric, each {actual, target, status, note?}. Status: green = at/above target, yellow = within 10 points below, red = further below, gray = no target or no data.",
@@ -14,10 +14,10 @@
   "dataGaps[]": "Known holes in the underlying data."
  },
  "_dataQuality": {
-  "totalMatchesFromAPI": 1958,
-  "uniqueMatchesLoaded": 1958,
-  "matchesAfterExclusions": 1581,
-  "uniqueCandidatesWithRankedEvents": 1529,
+  "totalMatchesFromAPI": 1974,
+  "uniqueMatchesLoaded": 1974,
+  "matchesAfterExclusions": 1597,
+  "uniqueCandidatesWithRankedEvents": 1545,
   "unclassifiedCandidates": 17,
   "exclusionsDropped": {
    "oa": 337,
@@ -39,7 +39,8 @@
    "2026-08",
    "2026-09",
    "2026-10",
-   "2026-11"
+   "2026-11",
+   "2026-12"
   ],
   "monthsWithSnapshots": [
    "2026-01",
@@ -52,33 +53,84 @@
    "2026-08",
    "2026-09",
    "2026-10",
-   "2026-11"
+   "2026-11",
+   "2026-12"
   ],
   "partialMonth": {
-   "month": "2026-11",
-   "daysElapsed": 25,
-   "daysInMonth": 30,
+   "month": "2026-12",
+   "daysElapsed": 2,
+   "daysInMonth": 31,
    "writtenToMonthly": true,
    "hasSnapshot": true,
    "roleDataPending": false,
-   "snapshotClosedWonRows": 21,
-   "carryForwardExcluded": 10,
+   "snapshotClosedWonRows": 13,
+   "carryForwardExcluded": 11,
    "intraMonthDupExcluded": 0,
-   "newWinsCounted": 11
+   "newWinsCounted": 2
   },
   "closedWonCarryForward": {
-   "2026-11": 10
+   "2026-11": 10,
+   "2026-12": 11
   },
   "closedWonIntraMonthDup": {},
-  "agingRosterFrom": "2026-11",
+  "agingRosterFrom": "2026-12",
+  "ttfRejectedRows": 4,
+  "ttfRejectedDetail": {
+   "2026-11": [
+    {
+     "client": "ADAUGEO",
+     "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
+     "candidate": "Carla Ross Darwin",
+     "jobHash": "Y676VV35",
+     "openedDate": "2026-10-09",
+     "startDate": "2026-12-10",
+     "timeToFill": 51,
+     "recomputedOpenedToStart": 62,
+     "reason": "start date in the future"
+    },
+    {
+     "client": "ADAUGEO",
+     "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
+     "candidate": "Rodney A. Lugod",
+     "jobHash": "Y676VV35",
+     "openedDate": "2026-10-09",
+     "startDate": "2026-11-19",
+     "timeToFill": -4,
+     "recomputedOpenedToStart": 41,
+     "reason": "non-positive timeToFill"
+    },
+    {
+     "client": "ADAUGEO",
+     "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
+     "candidate": "Earl Esparagoza",
+     "jobHash": "Y676VV35",
+     "openedDate": "2026-10-09",
+     "startDate": "2026-11-19",
+     "timeToFill": -4,
+     "recomputedOpenedToStart": 41,
+     "reason": "non-positive timeToFill"
+    },
+    {
+     "client": "ADAUGEO",
+     "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
+     "candidate": "JINO FERNANDEZ",
+     "jobHash": "Y676VV35",
+     "openedDate": "2026-10-09",
+     "startDate": "2026-12-03",
+     "timeToFill": -4,
+     "recomputedOpenedToStart": 55,
+     "reason": "non-positive timeToFill + start date in the future"
+    }
+   ]
+  },
   "stageFilter": "client-side (stage__in query param not trusted)",
-  "note": "Loaded 1958 match records; applied filter dropping 337 OA-internal + 0 EVERGREEN + 0 POOLING + 40 EXCLUDE_HASHES = 377 total; kept 1581 candidate-job matches across 1529 unique candidates. NEW LOGO and NEW REQUIREMENT both bucket to 'New Logo' (Manatal dropdown value + legacy value). 17 candidates are Unclassified (their jobs' justification is neither NEW LOGO/NEW REQUIREMENT nor RAMP nor BACKFILL) and are excluded from per-type conversions but counted in overall YTD."
+  "note": "Loaded 1974 match records; applied filter dropping 337 OA-internal + 0 EVERGREEN + 0 POOLING + 40 EXCLUDE_HASHES = 377 total; kept 1597 candidate-job matches across 1545 unique candidates. NEW LOGO and NEW REQUIREMENT both bucket to 'New Logo' (Manatal dropdown value + legacy value). 17 candidates are Unclassified (their jobs' justification is neither NEW LOGO/NEW REQUIREMENT nor RAMP nor BACKFILL) and are excluded from per-type conversions but counted in overall YTD."
  },
  "period": {
   "start": "2026-01-01",
-  "end": "2026-11-25",
-  "generatedOn": "2026-11-25",
-  "note": "monthly[] covers Jan-Nov. Jan-Oct are closed; Nov 2026 is partial (25/30 days) and has a snapshot carrying 11 new win(s) plus 10 carry-forward row(s) excluded as already won earlier."
+  "end": "2026-12-02",
+  "generatedOn": "2026-12-02",
+  "note": "monthly[] covers Jan-Dec. Jan-Nov are closed; Dec 2026 is partial (2/31 days) and carries 2 new starts from Dec 1."
  },
  "targets": {
   "interviewToEndorse": 70,
@@ -428,30 +480,30 @@
   {
    "month": "2026-11",
    "label": "Nov 2026",
-   "interviews": 129,
+   "interviews": 145,
    "endorsed": 52,
    "clientPass": 34,
-   "offers": 22,
+   "offers": 24,
    "hires": 22,
    "starts": 11,
-   "intToEnd": 40.3,
+   "intToEnd": 35.9,
    "endToClientPass": 65.4,
    "endToHire": 42.3,
-   "intToHire": 17.1,
-   "offerToStart": 50.0,
-   "rolesFilled": 11,
-   "avgTtf": 46,
+   "intToHire": 15.2,
+   "offerToStart": 45.8,
+   "rolesFilled": 12,
+   "avgTtf": 45,
    "medianTtf": 47,
-   "ttfSampleSize": 4,
+   "ttfSampleSize": 3,
    "ttfBuckets": {
     "le30": 0,
-    "d31_60": 4,
+    "d31_60": 3,
     "d61_90": 0,
     "gt90": 0
    },
    "openingBacklog": 30,
    "newOpens": 6,
-   "filled": 11,
+   "filled": 12,
    "lost": 1,
    "paused": 1,
    "stillOpen": 12,
@@ -459,70 +511,92 @@
    "monthlyTarget": 14,
    "carryForwardExcluded": 10,
    "carryForwardNote": "10 closed-won row(s) in snapshots/2026-11.json are carry-forwards of wins already counted in an earlier month (status won-pending-start). They are excluded from filled/rolesFilled/TTF here so the win is not double-counted; the snapshot is unchanged.",
+   "partial": false,
+   "daysElapsed": 30,
+   "daysInMonth": 30,
+   "_closed": "2026-12-02"
+  },
+  {
+   "month": "2026-12",
+   "label": "Dec 2026",
+   "interviews": 7,
+   "endorsed": 6,
+   "clientPass": 6,
+   "offers": 4,
+   "hires": 3,
+   "starts": 2,
+   "intToEnd": 85.7,
+   "endToClientPass": 100.0,
+   "endToHire": 50.0,
+   "intToHire": 42.9,
+   "offerToStart": 50.0,
+   "rolesFilled": 2,
+   "avgTtf": 63,
+   "medianTtf": 63,
+   "ttfSampleSize": 2,
+   "ttfBuckets": {
+    "le30": 0,
+    "d31_60": 1,
+    "d61_90": 0,
+    "gt90": 1
+   },
+   "openingBacklog": 24,
+   "newOpens": 0,
+   "filled": 2,
+   "lost": 0,
+   "paused": 0,
+   "stillOpen": 10,
+   "totalOpenAtSnapshot": 10,
+   "monthlyTarget": 14,
+   "carryForwardExcluded": 11,
+   "carryForwardNote": "11 closed-won row(s) in snapshots/2026-12.json are Nov OAs carried forward pending start. They are excluded from filled/rolesFilled/TTF here so wins are not double-counted.",
    "partial": true,
-   "daysElapsed": 25,
-   "daysInMonth": 30
+   "daysElapsed": 2,
+   "daysInMonth": 31,
+   "_added": "2026-12-02",
+   "_note": "First Dec refresh — partial. Dec-1 events: 2 MIRION Billing roles filled (Benedict Rivera X98R5V8R, MARK ESCAT 8XR33R4R); Joan Espinosa withdrew OA on Y676VV35; Leilani Aguilar JO + Norelie Villar OC on Y676VV35 (treated as Joan replacement + 1 extra HC)."
   }
  ],
  "ytdTotals": {
-  "interviews": 1529,
+  "interviews": 1546,
   "endorsed": 714,
-  "clientPass": 454,
-  "offers": 191,
-  "hires": 185,
-  "starts": 156
+  "clientPass": 456,
+  "offers": 197,
+  "hires": 188,
+  "starts": 158
  },
  "ytdRoles": {
-  "filled": 128,
+  "filled": 131,
   "lost": 17,
   "paused": 31,
   "newOpens": 216,
-  "currentlyOpen": 12,
-  "_note": "Role counts cover Jan-Nov; every month now has a snapshot. Nov 2026 contributes 11 fill(s), after excluding 10 carry-forward row(s) already won in an earlier month so no win is double-counted. currentlyOpen is the 2026-11 roster re-aged to 2026-11-25."
+  "currentlyOpen": 10,
+  "_note": "Role counts cover Jan-Dec; Dec 2026 contributes 2 fill(s) (Benedict Rivera X98R5V8R, MARK ESCAT 8XR33R4R, both 12-01). currentlyOpen is the 2026-12 roster re-aged to 2026-12-02."
  },
  "overallConversion": {
-  "interviewToEndorse": 46.7,
-  "endorseToClientPass": 63.6,
-  "clientPassToOffer": 42.1,
-  "endorseToHire": 25.9,
-  "interviewToHire": 12.1,
-  "offerToStart": 81.7,
-  "_nd": {
-   "interviewToEndorse": {
-    "n": 714,
-    "d": 1529
-   },
-   "endorseToHire": {
-    "n": 185,
-    "d": 714
-   },
-   "interviewToHire": {
-    "n": 185,
-    "d": 1529
-   },
-   "offerToStart": {
-    "n": 156,
-    "d": 191
-   }
-  }
+  "intToEnd": 46.2,
+  "endToClientPass": 63.9,
+  "endToHire": 26.3,
+  "intToHire": 12.2,
+  "offerToStart": 80.2
  },
  "ttfYtd": {
-  "avgTtf": 38.5,
-  "medianTtf": 34,
-  "sampleSize": 115,
+  "avgTtf": 38.4,
+  "medianTtf": 33.5,
+  "sampleSize": 114,
   "buckets": {
    "le30": 52,
-   "d31_60": 46,
+   "d31_60": 45,
    "d61_90": 13,
    "gt90": 4
   },
-  "pctLe30": 45.2,
-  "pctLe60": 85.2,
-  "note": "Across Jan-Nov 2026 snapshots; months with TTF data: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07, 2026-08, 2026-09, 2026-10, 2026-11. Nov 2026 is partial and contributes 4 TTF point(s)."
+  "pctLe30": 45.6,
+  "pctLe60": 85.1,
+  "note": "Across Jan-Nov 2026 snapshots; months with TTF data: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07, 2026-08, 2026-09, 2026-10, 2026-11. Nov 2026 is partial and contributes 3 TTF point(s)."
  },
  "kpiSnapshot": {
   "intToEnd": {
-   "actual": 46.7,
+   "actual": 46.2,
    "target": 70,
    "status": "red"
   },
@@ -538,32 +612,32 @@
    "status": "red"
   },
   "intToHire": {
-   "actual": 12.1,
+   "actual": 12.0,
    "target": 33,
    "status": "red"
   },
   "offerToStart": {
-   "actual": 81.7,
+   "actual": 80.8,
    "target": 90,
    "status": "yellow"
   },
   "avgTtf": {
-   "actual": 38.5,
+   "actual": 38.4,
    "target": null,
    "status": "gray",
-   "note": "No numeric target . n=115"
+   "note": "No numeric target . n=114"
   },
   "pctFilled30d": {
-   "actual": 45.2,
+   "actual": 45.6,
    "target": null,
    "status": "gray",
-   "note": "Informational . n=115"
+   "note": "Informational . n=114"
   },
   "pctFilled60d": {
-   "actual": 85.2,
+   "actual": 85.1,
    "target": null,
    "status": "gray",
-   "note": "Informational . n=115"
+   "note": "Informational . n=114"
   },
   "retention90d": {
    "actual": null,
@@ -588,13 +662,13 @@
    "ttfSampleSize": 31,
    "currentlyOpenRoles": 3,
    "currentlyOpenHc": 5,
-   "intToEnd": 46.6,
+   "intToEnd": 45.8,
    "endToClientPass": 60.3,
    "endToHire": 12.5,
-   "intToHire": 5.8,
+   "intToHire": 5.7,
    "offerToStart": 94.4,
    "_funnel": {
-    "interviews": 292,
+    "interviews": 297,
     "endorsed": 136,
     "clientPass": 82,
     "offers": 18,
@@ -606,21 +680,21 @@
    "type": "Ramp",
    "label": "Ramp",
    "rolesFilled": 75,
-   "avgTtf": 30.6,
-   "medianTtf": 23,
-   "ttfSampleSize": 65,
+   "avgTtf": 30.3,
+   "medianTtf": 23.0,
+   "ttfSampleSize": 64,
    "currentlyOpenRoles": 4,
    "currentlyOpenHc": 5,
    "intToEnd": 47.2,
    "endToClientPass": 64.2,
    "endToHire": 29.9,
    "intToHire": 14.1,
-   "offerToStart": 80.7,
+   "offerToStart": 79.6,
    "_funnel": {
     "interviews": 999,
     "endorsed": 472,
     "clientPass": 303,
-    "offers": 145,
+    "offers": 147,
     "hires": 141,
     "starts": 117
    }
@@ -628,19 +702,19 @@
   {
    "type": "Backfill",
    "label": "Backfill",
-   "rolesFilled": 22,
+   "rolesFilled": 23,
    "avgTtf": 35.1,
    "medianTtf": 32,
    "ttfSampleSize": 19,
    "currentlyOpenRoles": 2,
    "currentlyOpenHc": 2,
-   "intToEnd": 43.9,
+   "intToEnd": 42.0,
    "endToClientPass": 67.6,
    "endToHire": 25.7,
-   "intToHire": 11.3,
+   "intToHire": 10.8,
    "offerToStart": 75.0,
    "_funnel": {
-    "interviews": 239,
+    "interviews": 250,
     "endorsed": 105,
     "clientPass": 71,
     "offers": 28,
@@ -664,18 +738,18 @@
   "gt90": 0
  },
  "aging": {
-  "asOf": "2026-11-25",
+  "asOf": "2026-11-26",
   "rolesFrom": "2026-11",
   "totalOpenRoles": 9,
   "totalOpenHc": 12,
   "rolesOver30": 5,
   "rolesOver60": 2,
   "avgDaysByType": {
-   "newLogo": 20,
-   "ramp": 51,
-   "backfill": 34
+   "newLogo": 21,
+   "ramp": 52,
+   "backfill": 36
   },
-  "note": "Roster is the 2026-11 snapshot's open roles (newest available), with days-open recomputed live as of 2026-11-25."
+  "note": "Roster is the 2026-11 snapshot's open roles (newest available), with days-open recomputed live as of 2026-11-26."
  },
  "oldestOpen": [
   {
@@ -683,7 +757,7 @@
    "role": "BILLING ANALYST",
    "type": "Ramp",
    "opened": "2026-09-02",
-   "days": 84,
+   "days": 85,
    "headcount": 1
   },
   {
@@ -691,7 +765,7 @@
    "role": "PART-TIME E-COMMERCE SPECIALIST",
    "type": "Backfill",
    "opened": "2026-09-22",
-   "days": 64,
+   "days": 65,
    "headcount": 1
   },
   {
@@ -699,7 +773,7 @@
    "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION (2 of 7 HC still open)",
    "type": "Ramp",
    "opened": "2026-10-06",
-   "days": 50,
+   "days": 51,
    "headcount": 2
   },
   {
@@ -707,7 +781,7 @@
    "role": "CREATOR PARTNERSHIPS & PR COORDINATOR",
    "type": "New Logo",
    "opened": "2026-10-09",
-   "days": 47,
+   "days": 48,
    "headcount": 2
   },
   {
@@ -715,7 +789,7 @@
    "role": "SOCIAL MEDIA SPECIALIST & COPYWRITER",
    "type": "Ramp",
    "opened": "2026-10-16",
-   "days": 40,
+   "days": 41,
    "headcount": 1
   },
   {
@@ -723,7 +797,7 @@
    "role": "BILLING ANALYST",
    "type": "Ramp",
    "opened": "2026-10-27",
-   "days": 29,
+   "days": 30,
    "headcount": 1
   },
   {
@@ -731,7 +805,7 @@
    "role": "SENIOR MECHANICAL BUILDING SERVICES ENGINEER",
    "type": "New Logo",
    "opened": "2026-11-19",
-   "days": 6,
+   "days": 7,
    "headcount": 1
   },
   {
@@ -739,7 +813,7 @@
    "role": "JUNIOR MECHANICAL BUILDING SERVICES ENGINEER",
    "type": "New Logo",
    "opened": "2026-11-19",
-   "days": 6,
+   "days": 7,
    "headcount": 2
   },
   {
@@ -747,7 +821,7 @@
    "role": "BILLING ANALYST",
    "type": "Backfill",
    "opened": "2026-11-20",
-   "days": 5,
+   "days": 6,
    "headcount": 1
   }
  ],
@@ -759,12 +833,12 @@
   },
   "weakestMonth": {
    "month": "Jan 2026",
-   "reason": "only 11 hires on 178 interviews (6.2% Interview->Hire). Nov 2026 is excluded - it is only 25 of 30 days in.",
+   "reason": "only 11 hires on 178 interviews (6.2% Interview->Hire). Nov 2026 is excluded - it is only 26 of 30 days in.",
    "hires": 11
   },
   "ttfTrend": "Rising - avg TTF moved +8 days from 2026-05-2026-07 (30d) to 2026-08-2026-10 (38d)",
-  "pctFilled30dOverall": 45.2,
-  "pctFilled60dOverall": 85.2,
+  "pctFilled30dOverall": 45.6,
+  "pctFilled60dOverall": 85.1,
   "longestTtfPositionType": "New Logo - 57.3d average time-to-fill (n=31), vs Backfill at 35.1d. New Logo roles take materially longer to close.",
   "carryOverRisk": "5 of 9 currently-open roles (7 of 12 headcount) have been open more than 30 days; 2 past 60 days.",
   "biggestBottleneck": "Endorse -> Hire at 25.9% vs a 50% target - 24.1 points short, the widest gap of any tracked conversion.",
@@ -774,11 +848,11 @@
   "currentMonthPartial": {
    "month": "2026-11",
    "label": "Nov 2026",
-   "daysElapsed": 25,
+   "daysElapsed": 26,
    "daysInMonth": 30,
    "carryForwardExcluded": 10,
    "intraMonthDupExcluded": 0,
-   "note": "Nov 2026 is in monthly[] but covers only 25 of 30 days (129 interviews / 22 hires / 11 starts so far) - do not read it as a month-over-month decline. It HAS a snapshot, and of its 21 closed-won row(s), 10 are carry-forwards of earlier-month wins, leaving 11 new fill(s)."
+   "note": "Nov 2026 is in monthly[] but covers only 26 of 30 days (145 interviews / 22 hires / 11 starts so far) - do not read it as a month-over-month decline. It HAS a snapshot, and of its 22 closed-won row(s), 10 are carry-forwards of earlier-month wins, leaving 12 new fill(s)."
   },
   "_detail": {
    "bestMonthKey": "2026-07",
@@ -807,19 +881,20 @@
   }
  },
  "dataGaps": [
+  "TIME-TO-FILL REJECTED (upstream snapshot defect, not fixed here): 4 closed-won row(s) carry a timeToFill that cannot be used -- snapshots/2026-11.json -> ADAUGEO / CLINIC REFERRAL & PRIOR AUTHORIZATION / Carla Ross Darwin (jobHash Y676VV35): opened 2026-10-09, start 2026-12-10, timeToFill 51 whereas openedDate->startDate is 62 days [start date in the future], ADAUGEO / CLINIC REFERRAL & PRIOR AUTHORIZATION / Rodney A. Lugod (jobHash Y676VV35): opened 2026-10-09, start 2026-11-19, timeToFill -4 whereas openedDate->startDate is 41 days [non-positive timeToFill], ADAUGEO / CLINIC REFERRAL & PRIOR AUTHORIZATION / Earl Esparagoza (jobHash Y676VV35): opened 2026-10-09, start 2026-11-19, timeToFill -4 whereas openedDate->startDate is 41 days [non-positive timeToFill], ADAUGEO / CLINIC REFERRAL & PRIOR AUTHORIZATION / JINO FERNANDEZ (jobHash Y676VV35): opened 2026-10-09, start 2026-12-03, timeToFill -4 whereas openedDate->startDate is 55 days [non-positive timeToFill + start date in the future]. A negative time-to-fill is impossible and would have been bucketed as a sub-30-day fill, pulling avgTtf down and inflating pctLe30; a start date in the future means the fill is not realised yet, which the house convention records as timeToFill None rather than a number. These rows STILL COUNT as wins in filled/rolesFilled -- only their TTF point is withheld, so ttfSampleSize is lower than the win count for the affected month. The snapshots were NOT modified; the fix belongs in the dashboard snapshot build, which should recompute timeToFill as startDate - openedDate and leave it null until the candidate starts.",
   "90-day retention is not tracked in Manatal - kpiSnapshot.retention90d.actual is null.",
   "Regularization rate is not tracked in Manatal - kpiSnapshot.regularization.actual is null.",
   "Manatal's Open API exposes only each match's CURRENT stage, so a candidate endorsed and then failed on a job collapses to rank 0 on that job; they still count if another of their matches holds rank >= 2.",
-  "CARRY-FORWARD: 10 of the 21 closed-won rows in snapshots/2026-11.json duplicate a (client, role, candidate) already present in an earlier month's closedWon. They were won earlier and are counted there, so this build excludes them from 2026-11 filled/rolesFilled/TTF; ytdRoles.filled would otherwise overstate by 10. The true new-win count for 2026-11 is 11. The snapshot itself was NOT modified.",
+  "CARRY-FORWARD: 10 of the 22 closed-won rows in snapshots/2026-11.json duplicate a (client, role, candidate) already present in an earlier month's closedWon. They were won earlier and are counted there, so this build excludes them from 2026-11 filled/rolesFilled/TTF; ytdRoles.filled would otherwise overstate by 10. The true new-win count for 2026-11 is 12. The snapshot itself was NOT modified.",
   "INTRA-MONTH DUPLICATE CHECK CLEAN: no month's closedWon names the same candidate twice on the same (client, role). The intra-month dedupe remains armed for future runs.",
   "SNAPSHOT INVARIANTS HOLD for 2026-11: startOfMonth=30 == somCarryOver headcount (30) across 11 role(s), and totalOpen == pipeline.open (12). monthly[].openingBacklog for 2026-11 propagates startOfMonth verbatim and is not suspect.",
-  "aging/oldestOpen/agingBuckets describe the 2026-11 snapshot's open roles with days-open recomputed live as of 2026-11-25, so they run ahead of the frozen snapshot values. Roles opened or closed after that snapshot was last written are NOT reflected. snapshots/2026-11.json itself was not modified.",
+  "aging/oldestOpen/agingBuckets describe the 2026-11 snapshot's open roles with days-open recomputed live as of 2026-11-26, so they run ahead of the frozen snapshot values. Roles opened or closed after that snapshot was last written are NOT reflected. snapshots/2026-11.json itself was not modified.",
   "Oct 2026 is a CLOSED month and participates in weakestMonth and the TTF trend. Its role counts come from snapshots/2026-10.json as last written; 19 of 22 closed-won roles carry a timeToFill (3 have no start date yet and are excluded from TTF).",
   "Sep 2026 has TTF data for 11 of 13 closed-won roles; 2 role(s) have no start date yet and are excluded from TTF.",
   "YTD totals are unique-candidate counts and deliberately do not equal the sum of the monthly columns.",
   "Funnel counts are keyed on Manatal candidate id, so one person held under two candidate records counts twice. A known instance on MIRION (NUCMED) BILLING ANALYST inflates that role's funnel by 1.",
   "Position type is derived from Manatal custom_fields.justification. NEW LOGO and NEW REQUIREMENT both map to 'New Logo'; RAMP->Ramp; BACKFILL->Backfill. 17 candidates whose jobs' justification is none of these are Unclassified and excluded from positionTypes[] conversions.",
-  "Loaded 1958 match records; after excluding OA-internal, EVERGREEN, POOLING and EXCLUDE_HASHES jobs, 1581 matches across 1529 unique candidates remain.",
+  "Loaded 1974 match records; after excluding OA-internal, EVERGREEN, POOLING and EXCLUDE_HASHES jobs, 1597 matches across 1545 unique candidates remain.",
   "Stage filtering is done CLIENT-SIDE: this run paged every match with updated_at >= 2026-01-01 and kept the nine tracked stages itself, because Manatal's stage__in query param has returned wrong stages and spurious zeros."
  ]
 }

@@ -1,13 +1,13 @@
 {
-  "_generated": "2026-11-25",
-  "_note": "Six-stage pipeline: Initial Interview -> Client Endorsement -> Client Interview -> Job Offer -> Ongoing Contract -> Offer Accepted. Each candidate is an object with name + movedAt. movedAt priority: Offer Accepted/Job Offer -> offer_at else updated_at; Ongoing Contract -> updated_at; Client Interview -> interview_at else submitted_at else updated_at; Client Endorsement -> submitted_at else updated_at; Initial Interview -> updated_at. 2026-11-25 run #2 (incremental): Joshua Cariño (W3957Y66) JobOffer->OfferAccepted (new Closed Won); Leilani Aguilar + Norelie Villar (Y676VV35) CE->CI; Benedict Rion Rivera (Y677VVX5) II->CI; Wowie Aragona (5W7984R3) CE->II.",
+  "_generated": "2026-12-02",
+  "_note": "Dec 2 2026 refresh (first Dec run). Six-stage pipeline: Initial Interview -> Client Endorsement -> Client Interview -> Job Offer -> Ongoing Contract -> Offer Accepted. Delta from Nov 25 override: (a) 2 Dec starters — Benedict Rion Rivera (X98R5V8R) and MARK ESCAT (8XR33R4R), both hired_at 2026-12-01 on new MIRION Billing roles after moving off Y677VVX5; (b) Joan Espinosa (Y676VV35) withdrew from Offer Accepted 2026-12-01; (c) Leilani Aguilar (Y676VV35) CI->Job Offer 2026-12-01 and Norelie Villar (Y676VV35) CI->Ongoing Contract 2026-12-01; (d) GAVBIZ: VENAICA + SAMUEL CE->CI 2026-12-01; (e) BLUESKY X97956W3 all three CE candidates (XYRUS, Sherryll, Rhollet) dropped 2026-12-02; (f) PARISA: JABRIEL + JASMIN dropped 2026-12-02, XIAN DY + April Anne Abenio new II; (g) JCPS Junior: Lester + Jasper CE->CI, John Adrian II->CE; Senior: Rhine Vasquez + Melchor Mendoza new II, Juanito Capule new CI.",
   "roles": [
     {
       "client": "MIRION (NUCMED)",
-      "role": "BILLING ANALYST (SoM carryover — Oscar withdrew 11/24)",
+      "role": "BILLING ANALYST (SoM carryover — Benedict started 12/1)",
       "hc": 1,
       "opened": "2026-09-02",
-      "days": 84,
+      "days": 91,
       "type": "Ramp",
       "initialInterview": [
         {
@@ -19,14 +19,19 @@
       "clientInterview": [],
       "jobOffer": [],
       "ongoingContract": [],
-      "offerAccepted": []
+      "offerAccepted": [
+        {
+          "name": "Benedict Rion Rivera",
+          "movedAt": "2026-12-01"
+        }
+      ]
     },
     {
       "client": "GAVBIZ LTD",
       "role": "PART-TIME E-COMMERCE SPECIALIST",
       "hc": 1,
       "opened": "2026-09-22",
-      "days": 64,
+      "days": 71,
       "type": "Backfill",
       "initialInterview": [
         {
@@ -42,20 +47,19 @@
           "movedAt": "2026-11-20"
         }
       ],
-      "clientEndorsement": [
-        {
-          "name": "VENAICA ANTOINETTE AMADO",
-          "movedAt": "2026-11-25"
-        },
-        {
-          "name": "SAMUEL REU D. FLORES",
-          "movedAt": "2026-11-25"
-        }
-      ],
+      "clientEndorsement": [],
       "clientInterview": [
         {
           "name": "Elgin Macadildig",
           "movedAt": "2026-11-23"
+        },
+        {
+          "name": "VENAICA ANTOINETTE AMADO",
+          "movedAt": "2026-12-01"
+        },
+        {
+          "name": "SAMUEL REU D. FLORES",
+          "movedAt": "2026-12-01"
         }
       ],
       "jobOffer": [],
@@ -67,7 +71,7 @@
       "role": "HUBSPOT CRM COORDINATOR (PAUSED — on hold)",
       "hc": 1,
       "opened": "2026-09-23",
-      "days": 63,
+      "days": 70,
       "type": "Ramp",
       "initialInterview": [
         {
@@ -107,7 +111,7 @@
       "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION (2 of 7 HC open)",
       "hc": 2,
       "opened": "2026-10-06",
-      "days": 50,
+      "days": 57,
       "type": "Ramp",
       "initialInterview": [],
       "clientEndorsement": [],
@@ -126,20 +130,20 @@
       "role": "CREATOR PARTNERSHIPS & PR COORDINATOR",
       "hc": 2,
       "opened": "2026-10-09",
-      "days": 47,
+      "days": 54,
       "type": "New Logo",
       "initialInterview": [
         {
-          "name": "JABRIEL SUMAGAYAN",
-          "movedAt": "2026-11-25"
-        },
-        {
-          "name": "JASMIN ALBERTO",
-          "movedAt": "2026-11-25"
-        },
-        {
           "name": "Bernadette Tejada",
           "movedAt": "2026-11-24"
+        },
+        {
+          "name": "XIAN DY",
+          "movedAt": "2026-11-26"
+        },
+        {
+          "name": "April Anne Abenio",
+          "movedAt": "2026-12-01"
         }
       ],
       "clientEndorsement": [],
@@ -155,25 +159,26 @@
     },
     {
       "client": "ADAUGEO",
-      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION (13 HC)",
+      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION (13 HC — Joan withdrew 12/1, Leilani JO 12/1, Norelie OC 12/1)",
       "hc": 13,
       "opened": "2026-10-09",
-      "days": 47,
+      "days": 54,
       "type": "Ramp",
       "initialInterview": [],
       "clientEndorsement": [],
-      "clientInterview": [
+      "clientInterview": [],
+      "jobOffer": [
         {
           "name": "Leilani D.P. Aguilar",
-          "movedAt": "2026-11-25"
-        },
-        {
-          "name": "NORELIE D. VILLAR",
-          "movedAt": "2026-11-25"
+          "movedAt": "2026-12-01"
         }
       ],
-      "jobOffer": [],
-      "ongoingContract": [],
+      "ongoingContract": [
+        {
+          "name": "NORELIE D. VILLAR",
+          "movedAt": "2026-12-01"
+        }
+      ],
       "offerAccepted": [
         {
           "name": "John Paul Bucao Delaraga",
@@ -206,78 +211,18 @@
         {
           "name": "Renaliza B. Pavo",
           "movedAt": "2026-10-21"
-        },
-        {
-          "name": "Joan Espinosa",
-          "movedAt": "2026-10-21"
         }
       ]
     },
     {
-      "client": "PINEAPPLE AUDIO",
-      "role": "PART-TIME NETSUITE BOOKKEEPER",
-      "hc": 1,
-      "opened": "2026-10-14",
-      "days": 42,
-      "type": "New Logo",
-      "initialInterview": [
-        {
-          "name": "CARMELO HINACAY",
-          "movedAt": "2026-10-30"
-        },
-        {
-          "name": "Aimee Princess Lopez",
-          "movedAt": "2026-10-30"
-        },
-        {
-          "name": "JOANNA INSIGNE",
-          "movedAt": "2026-10-30"
-        },
-        {
-          "name": "Joyce Grande",
-          "movedAt": "2026-10-30"
-        },
-        {
-          "name": "JUDY ANN N. MISTADES",
-          "movedAt": "2026-10-30"
-        },
-        {
-          "name": "MARK CRISTOPHER ANGELO N. SERRANO",
-          "movedAt": "2026-10-30"
-        },
-        {
-          "name": "Daisy Roda",
-          "movedAt": "2026-10-19"
-        }
-      ],
-      "clientEndorsement": [],
-      "clientInterview": [],
-      "jobOffer": [],
-      "ongoingContract": [],
-      "offerAccepted": []
-    },
-    {
       "client": "BLUESKY",
-      "role": "SOCIAL MEDIA SPECIALIST & COPYWRITER",
+      "role": "SOCIAL MEDIA SPECIALIST & COPYWRITER (all 3 CE candidates dropped 12/2)",
       "hc": 1,
       "opened": "2026-10-16",
-      "days": 40,
+      "days": 47,
       "type": "Ramp",
       "initialInterview": [],
-      "clientEndorsement": [
-        {
-          "name": "XYRUS CANLAS",
-          "movedAt": "2026-11-20"
-        },
-        {
-          "name": "Sherryll Millicent Paguio",
-          "movedAt": "2026-11-20"
-        },
-        {
-          "name": "Rhollet G.",
-          "movedAt": "2026-11-04"
-        }
-      ],
+      "clientEndorsement": [],
       "clientInterview": [],
       "jobOffer": [],
       "ongoingContract": [],
@@ -285,24 +230,29 @@
     },
     {
       "client": "MIRION (NUCMED)",
-      "role": "BILLING ANALYST (SoM carryover — Angelina withdrew 11/25)",
+      "role": "BILLING ANALYST (SoM carryover — MARK ESCAT started 12/1)",
       "hc": 1,
       "opened": "2026-10-27",
-      "days": 29,
+      "days": 36,
       "type": "Ramp",
       "initialInterview": [],
       "clientEndorsement": [],
       "clientInterview": [],
       "jobOffer": [],
       "ongoingContract": [],
-      "offerAccepted": []
+      "offerAccepted": [
+        {
+          "name": "MARK ESCAT",
+          "movedAt": "2026-12-01"
+        }
+      ]
     },
     {
       "client": "DEMAND BRIDGE",
-      "role": "INTEGRATION ENGINEER (reopen — Joshua OA 11/25)",
+      "role": "INTEGRATION ENGINEER (Joshua OA pending start)",
       "hc": 1,
       "opened": "2026-11-06",
-      "days": 19,
+      "days": 26,
       "type": "Backfill",
       "initialInterview": [],
       "clientEndorsement": [],
@@ -318,10 +268,10 @@
     },
     {
       "client": "MIRION (NUCMED)",
-      "role": "BILLING ANALYST (req 5W7984R3 — Clariza OA)",
+      "role": "BILLING ANALYST (req 5W7984R3 — Clariza OA start 2027-01-07)",
       "hc": 1,
       "opened": "2026-11-10",
-      "days": 15,
+      "days": 22,
       "type": "Backfill",
       "initialInterview": [
         {
@@ -354,7 +304,7 @@
       "role": "JUNIOR MECHANICAL BUILDING SERVICES ENGINEER",
       "hc": 2,
       "opened": "2026-11-18",
-      "days": 7,
+      "days": 14,
       "type": "New Logo",
       "initialInterview": [
         {
@@ -378,21 +328,26 @@
           "movedAt": "2026-11-20"
         },
         {
-          "name": "John Adrian Olid",
-          "movedAt": "2026-11-19"
+          "name": "Kenneth Jolo Concepcion",
+          "movedAt": "2026-11-20"
         }
       ],
       "clientEndorsement": [
         {
+          "name": "John Adrian Olid",
+          "movedAt": "2026-11-27"
+        }
+      ],
+      "clientInterview": [
+        {
           "name": "Lester Josef Suarez",
-          "movedAt": "2026-11-24"
+          "movedAt": "2026-11-26"
         },
         {
           "name": "Jasper Emil Buquis",
-          "movedAt": "2026-11-19"
+          "movedAt": "2026-11-26"
         }
       ],
-      "clientInterview": [],
       "jobOffer": [],
       "ongoingContract": [],
       "offerAccepted": []
@@ -402,16 +357,29 @@
       "role": "SENIOR MECHANICAL BUILDING SERVICES ENGINEER",
       "hc": 1,
       "opened": "2026-11-19",
-      "days": 6,
+      "days": 13,
       "type": "New Logo",
       "initialInterview": [
         {
           "name": "Rommel Marquez Sanchez",
           "movedAt": "2026-11-23"
+        },
+        {
+          "name": "Rhine Stephen Vasquez",
+          "movedAt": "2026-11-26"
+        },
+        {
+          "name": "Melchor Mendoza",
+          "movedAt": "2026-11-27"
         }
       ],
       "clientEndorsement": [],
-      "clientInterview": [],
+      "clientInterview": [
+        {
+          "name": "Juanito Jr. Capule",
+          "movedAt": "2026-11-26"
+        }
+      ],
       "jobOffer": [],
       "ongoingContract": [],
       "offerAccepted": []
@@ -421,7 +389,7 @@
       "role": "BILLING ANALYST (backfill — opened 11/20)",
       "hc": 1,
       "opened": "2026-11-20",
-      "days": 5,
+      "days": 12,
       "type": "Backfill",
       "initialInterview": [
         {
@@ -434,16 +402,7 @@
         }
       ],
       "clientEndorsement": [],
-      "clientInterview": [
-        {
-          "name": "Benedict Rion Rivera",
-          "movedAt": "2026-11-25"
-        },
-        {
-          "name": "MARK ESCAT",
-          "movedAt": "2026-11-24"
-        }
-      ],
+      "clientInterview": [],
       "jobOffer": [],
       "ongoingContract": [],
       "offerAccepted": []
