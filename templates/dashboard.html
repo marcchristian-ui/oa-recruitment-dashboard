@@ -1375,6 +1375,40 @@ function drawFilledPendingStart(){
     collect((amAll[mk]||{}).closedWon, mk, true);
   });
 
+  // Dedupe: a pending-start candidate carried forward from Nov into Dec will
+  // appear in both snapshots' closedWon. Keep the entry from the latest cohort
+  // (most-recent cohortMonth) per (client|role|candidate) key so the row
+  // reflects the current snapshot's startDate/stage.
+  (function(){
+    var byKey = {};
+    all.forEach(function(r){
+      var k = ((r.client||"")+'|'+(r.role||"")+'|'+(r.candidate||"")).toLowerCase();
+      if(!byKey[k] || (r.cohortMonth||"") > (byKey[k].cohortMonth||"")) byKey[k] = r;
+    });
+    all = Object.keys(byKey).map(function(k){return byKey[k];});
+  })();
+
+  // Exclude anyone who withdrew — a Nov OA who pulled out before starting may
+  // still sit in Nov's closedWon but has a corresponding entry in the current
+  // month's withdrawals array. Drop those from the pending-start view.
+  (function(){
+    var wd = {};
+    (DATA.withdrawals||[]).forEach(function(w){
+      var k = ((w.client||"")+'|'+(w.role||"")+'|'+(w.candidate||"")).toLowerCase();
+      wd[k] = true;
+    });
+    Object.keys(amAll).forEach(function(mk){
+      ((amAll[mk]||{}).withdrawals||[]).forEach(function(w){
+        var k = ((w.client||"")+'|'+(w.role||"")+'|'+(w.candidate||"")).toLowerCase();
+        wd[k] = true;
+      });
+    });
+    all = all.filter(function(r){
+      var k = ((r.client||"")+'|'+(r.role||"")+'|'+(r.candidate||"")).toLowerCase();
+      return !wd[k];
+    });
+  })();
+
   // Sort: soonest start date first, blanks last; then by client/candidate.
   all.sort(function(a,b){
     if(a.startD && b.startD) return a.startD - b.startD;
