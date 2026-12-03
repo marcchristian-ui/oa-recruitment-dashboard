@@ -6,11 +6,11 @@
   "additionalInMonthRoles": 0,
   "monthlyTarget": 14,
   "pipeline": {
-    "open": 11,
-    "forJobOffer": 1,
+    "open": 9,
+    "forJobOffer": 2,
     "ongoingContract": 1,
-    "offerAccepted": 12,
-    "started": 0,
+    "offerAccepted": 6,
+    "started": 7,
     "paused": 1
   },
   "pausedRoles": [
@@ -95,8 +95,8 @@
       "offerDate": "2026-10-23",
       "startDate": "2026-12-03",
       "timeToHire": 14,
-      "timeToFill": -4,
-      "stage": "Offer Accepted",
+      "timeToFill": 55,
+      "stage": "Started",
       "type": "Ramp",
       "candidate": "JINO FERNANDEZ",
       "jobHash": "Y676VV35",
@@ -110,8 +110,8 @@
       "offerDate": "2026-10-23",
       "startDate": "2026-12-03",
       "timeToHire": 14,
-      "timeToFill": null,
-      "stage": "Offer Accepted",
+      "timeToFill": 55,
+      "stage": "Started",
       "type": "Ramp",
       "candidate": "Renaliza B. Pavo",
       "jobHash": "Y676VV35",
@@ -126,7 +126,7 @@
       "startDate": "2026-12-03",
       "timeToHire": 14,
       "timeToFill": 55,
-      "stage": "Offer Accepted",
+      "stage": "Started",
       "type": "Ramp",
       "candidate": "John Paul Bucao Delaraga",
       "jobHash": "Y676VV35",
@@ -141,7 +141,7 @@
       "startDate": "2026-12-03",
       "timeToHire": 14,
       "timeToFill": 55,
-      "stage": "Offer Accepted",
+      "stage": "Started",
       "type": "Ramp",
       "candidate": "Mary Grace Vedana",
       "jobHash": "Y676VV35",
@@ -156,7 +156,7 @@
       "startDate": "2026-12-03",
       "timeToHire": 14,
       "timeToFill": 55,
-      "stage": "Offer Accepted",
+      "stage": "Started",
       "type": "Ramp",
       "candidate": "Braille Gonzales",
       "jobHash": "Y676VV35",
@@ -171,7 +171,7 @@
       "startDate": "2026-12-03",
       "timeToHire": 14,
       "timeToFill": 55,
-      "stage": "Offer Accepted",
+      "stage": "Started",
       "type": "Ramp",
       "candidate": "Mayce Besin Tomenio",
       "jobHash": "Y676VV35",
@@ -186,7 +186,7 @@
       "startDate": "2026-12-03",
       "timeToHire": 14,
       "timeToFill": 55,
-      "stage": "Offer Accepted",
+      "stage": "Started",
       "type": "Ramp",
       "candidate": "Nonelyn Alejandro",
       "jobHash": "Y676VV35",
@@ -206,21 +206,49 @@
       "candidate": "Joshua B. Cariño",
       "jobHash": "W3957Y66",
       "jobHC": 1
-    }
-  ],
-  "inOfferRoles": [
+    },
     {
       "client": "ADAUGEO",
       "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
       "headcount": 1,
       "openedDate": "2026-10-09",
       "offerDate": "2026-12-01",
-      "stage": "Job Offer",
+      "startDate": "2026-12-10",
+      "timeToHire": 53,
+      "timeToFill": 62,
+      "stage": "Offer Accepted",
       "type": "Ramp",
-      "candidate": "Leilani D.P. Aguilar",
+      "candidate": "NORELIE D. VILLAR",
       "jobHash": "Y676VV35",
-      "jobHC": 13,
-      "startDate": "2026-12-10"
+      "jobHC": 13
+    }
+  ],
+  "inOfferRoles": [
+    {
+      "client": "JCPS MECHANICAL",
+      "role": "JUNIOR MECHANICAL BUILDING SERVICES ENGINEER",
+      "headcount": 1,
+      "openedDate": "2026-11-19",
+      "offerDate": "2026-12-03",
+      "stage": "Job Offer",
+      "type": "New Logo",
+      "candidate": "Jasper Emil Buquis",
+      "jobHash": "5W783R6R",
+      "jobHC": 2,
+      "startDate": null
+    },
+    {
+      "client": "JCPS MECHANICAL",
+      "role": "SENIOR MECHANICAL BUILDING SERVICES ENGINEER",
+      "headcount": 1,
+      "openedDate": "2026-11-19",
+      "offerDate": "2026-12-03",
+      "stage": "Job Offer",
+      "type": "New Logo",
+      "candidate": "Juanito Jr. Capule",
+      "jobHash": "RYW93R7R",
+      "jobHC": 1,
+      "startDate": null
     }
   ],
   "ongoingContractRoles": [
@@ -232,7 +260,7 @@
       "offerDate": "2026-12-01",
       "stage": "Ongoing Contract",
       "type": "Ramp",
-      "candidate": "NORELIE D. VILLAR",
+      "candidate": "Leilani D.P. Aguilar",
       "jobHash": "Y676VV35",
       "jobHC": 13,
       "startDate": "2026-12-10"
@@ -260,7 +288,7 @@
       "role": "BILLING ANALYST",
       "headcount": 1,
       "opened": "2026-09-02",
-      "days": 91,
+      "days": 92,
       "type": "Ramp",
       "status": "oa-pending-start",
       "hash": "X98R5V8R"
@@ -270,7 +298,7 @@
       "role": "PART-TIME E-COMMERCE SPECIALIST",
       "headcount": 1,
       "opened": "2026-09-22",
-      "days": 71,
+      "days": 72,
       "type": "Backfill",
       "status": "active",
       "hash": "5W8XW6R3"
@@ -280,7 +308,7 @@
       "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION (2 of 7 HC still open)",
       "headcount": 2,
       "opened": "2026-10-06",
-      "days": 57,
+      "days": 58,
       "type": "Ramp",
       "status": "active",
       "hash": "5W8593W3"
@@ -290,7 +318,7 @@
       "role": "CREATOR PARTNERSHIPS & PR COORDINATOR",
       "headcount": 2,
       "opened": "2026-10-09",
-      "days": 54,
+      "days": 55,
       "type": "New Logo",
       "status": "active",
       "hash": "V68579W6"
@@ -300,7 +328,7 @@
       "role": "SOCIAL MEDIA SPECIALIST & COPYWRITER",
       "headcount": 1,
       "opened": "2026-10-16",
-      "days": 47,
+      "days": 48,
       "type": "Ramp",
       "status": "active",
       "hash": "X97956W3"
@@ -310,7 +338,7 @@
       "role": "BILLING ANALYST",
       "headcount": 1,
       "opened": "2026-10-27",
-      "days": 36,
+      "days": 37,
       "type": "Ramp",
       "status": "oa-pending-start",
       "hash": "8XR33R4R"
@@ -320,7 +348,7 @@
       "role": "SENIOR MECHANICAL BUILDING SERVICES ENGINEER",
       "headcount": 1,
       "opened": "2026-11-19",
-      "days": 13,
+      "days": 14,
       "type": "New Logo",
       "status": "active",
       "hash": "RYW93R7R"
@@ -330,7 +358,7 @@
       "role": "JUNIOR MECHANICAL BUILDING SERVICES ENGINEER",
       "headcount": 2,
       "opened": "2026-11-19",
-      "days": 13,
+      "days": 14,
       "type": "New Logo",
       "status": "active",
       "hash": "5W783R6R"
@@ -340,7 +368,7 @@
       "role": "BILLING ANALYST",
       "headcount": 1,
       "opened": "2026-11-20",
-      "days": 12,
+      "days": 13,
       "type": "Backfill",
       "status": "active",
       "hash": "Y677VVX5"
@@ -350,7 +378,7 @@
       "role": "HUBSPOT CRM COORDINATOR",
       "headcount": 1,
       "opened": "2026-09-23",
-      "days": 70,
+      "days": 71,
       "type": "Ramp",
       "status": "paused",
       "hash": "V68R7378"
@@ -360,7 +388,7 @@
       "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
       "headcount": 13,
       "opened": "2026-10-09",
-      "days": 54,
+      "days": 55,
       "type": "Ramp",
       "status": "active",
       "hash": "Y676VV35"
@@ -370,7 +398,7 @@
       "role": "BILLING ANALYST (req 5W7984R3)",
       "headcount": 1,
       "opened": "2026-11-10",
-      "days": 22,
+      "days": 23,
       "type": "Backfill",
       "status": "oa-pending-start",
       "hash": "5W7984R3"
@@ -380,7 +408,7 @@
       "role": "INTEGRATION ENGINEER",
       "headcount": 1,
       "opened": "2026-11-06",
-      "days": 26,
+      "days": 27,
       "type": "Backfill",
       "status": "oa-pending-start",
       "hash": "W3957Y66"
@@ -392,7 +420,7 @@
       "headcount": 1,
       "type": "New Logo",
       "opened": "2026-12-02",
-      "days": 0,
+      "days": 1,
       "status": "active"
     }
   ],
@@ -403,7 +431,7 @@
         "client": "PARISA WANG",
         "type": "New Logo",
         "opened": "2026-10-09",
-        "days": 54,
+        "days": 55,
         "headcount": 2,
         "hash": "V68579W6"
       },
@@ -412,7 +440,7 @@
         "client": "JCPS MECHANICAL",
         "type": "New Logo",
         "opened": "2026-11-19",
-        "days": 13,
+        "days": 14,
         "headcount": 1,
         "hash": "RYW93R7R"
       },
@@ -421,7 +449,7 @@
         "client": "JCPS MECHANICAL",
         "type": "New Logo",
         "opened": "2026-11-19",
-        "days": 13,
+        "days": 14,
         "headcount": 2,
         "hash": "5W783R6R"
       },
@@ -431,7 +459,7 @@
         "role": "CLIENT CARE AI SPECIALIST",
         "headcount": 1,
         "opened": "2026-12-02",
-        "days": 0
+        "days": 1
       }
     ],
     "rampJobs": [
@@ -440,7 +468,7 @@
         "client": "ADAUGEO",
         "type": "Ramp",
         "opened": "2026-10-06",
-        "days": 57,
+        "days": 58,
         "headcount": 2,
         "hash": "5W8593W3"
       },
@@ -449,7 +477,7 @@
         "client": "BLUESKY",
         "type": "Ramp",
         "opened": "2026-10-16",
-        "days": 47,
+        "days": 48,
         "headcount": 1,
         "hash": "X97956W3"
       },
@@ -458,7 +486,7 @@
         "client": "ADAUGEO",
         "type": "Ramp",
         "opened": "2026-10-09",
-        "days": 54,
+        "days": 55,
         "headcount": 13,
         "hash": "Y676VV35"
       }
@@ -469,7 +497,7 @@
         "client": "GAVBIZ LTD",
         "type": "Backfill",
         "opened": "2026-09-22",
-        "days": 71,
+        "days": 72,
         "headcount": 1,
         "hash": "5W8XW6R3"
       },
@@ -478,7 +506,7 @@
         "client": "MIRION (NUCMED)",
         "type": "Backfill",
         "opened": "2026-11-20",
-        "days": 12,
+        "days": 13,
         "headcount": 1,
         "hash": "Y677VVX5"
       },
@@ -487,7 +515,7 @@
         "client": "DEMAND BRIDGE",
         "type": "Backfill",
         "opened": "2026-11-06",
-        "days": 26,
+        "days": 27,
         "headcount": 1,
         "hash": "W3957Y66"
       },
@@ -496,7 +524,7 @@
         "client": "MIRION (NUCMED)",
         "type": "Backfill",
         "opened": "2026-11-10",
-        "days": 22,
+        "days": 23,
         "headcount": 1,
         "hash": "5W7984R3"
       }
@@ -519,7 +547,7 @@
         "client": "GAVBIZ LTD",
         "type": "Backfill",
         "opened": "2026-09-22",
-        "days": 71,
+        "days": 72,
         "headcount": 1,
         "hash": "5W8XW6R3"
       },
@@ -528,7 +556,7 @@
         "client": "ADAUGEO",
         "type": "Ramp",
         "opened": "2026-10-06",
-        "days": 57,
+        "days": 58,
         "headcount": 2,
         "hash": "5W8593W3"
       },
@@ -537,7 +565,7 @@
         "client": "PARISA WANG",
         "type": "New Logo",
         "opened": "2026-10-09",
-        "days": 54,
+        "days": 55,
         "headcount": 2,
         "hash": "V68579W6"
       },
@@ -546,7 +574,7 @@
         "client": "BLUESKY",
         "type": "Ramp",
         "opened": "2026-10-16",
-        "days": 47,
+        "days": 48,
         "headcount": 1,
         "hash": "X97956W3"
       },
@@ -555,7 +583,7 @@
         "client": "JCPS MECHANICAL",
         "type": "New Logo",
         "opened": "2026-11-19",
-        "days": 13,
+        "days": 14,
         "headcount": 1,
         "hash": "RYW93R7R"
       },
@@ -564,7 +592,7 @@
         "client": "JCPS MECHANICAL",
         "type": "New Logo",
         "opened": "2026-11-19",
-        "days": 13,
+        "days": 14,
         "headcount": 2,
         "hash": "5W783R6R"
       },
@@ -573,7 +601,7 @@
         "client": "MIRION (NUCMED)",
         "type": "Backfill",
         "opened": "2026-11-20",
-        "days": 12,
+        "days": 13,
         "headcount": 1,
         "hash": "Y677VVX5"
       },
@@ -583,7 +611,7 @@
         "role": "CLIENT CARE AI SPECIALIST",
         "headcount": 1,
         "openedDate": "2026-12-02",
-        "days": 0,
+        "days": 1,
         "type": "New Logo"
       }
     ]
@@ -594,6 +622,6 @@
   "activeRequisitionsRoles": 13,
   "operationalHcStart": 280,
   "targetFormula": "5% of operational HC (start of Dec) — estimated 271 Nov SoM + 9 Nov starters = 280; no verified departures",
-  "_generated": "2026-12-02",
-  "_note": "First Dec refresh. SoM = 24 HC on 13 roles (12 open + 1 paused + 11 OA pending-start). Dec events: 2 Started (Benedict Rivera X98R5V8R, MARK ESCAT 8XR33R4R, both Dec 1); 1 withdrawal (Joan Espinosa Y676VV35 Dec 1 — OA stage); 1 new Job Offer (Leilani Aguilar Y676VV35) + 1 new Ongoing Contract (Norelie Villar Y676VV35) treated as Joan replacement + 1 net additional HC. Pipeline reconcile 25 = 24 + 1 − 0. · 2026-12-02 PATCH: Benedict Rion Rivera + MARK ESCAT actual start 2026-12-14 (not 12-01); 5 ADAUGEO Y676 cohort start 2026-12-03 (not 12-10); Joshua B. Cariño start 2026-12-07 (was null). Pipeline: started 2 → 0, offerAccepted 10 → 12. · 2026-12-02 PATCH 2: Leilani FJO + NORELIE OC startDate -> 2026-12-10. Added THATCHER TECHNOLOGY GROUP CLIENT CARE AI SPECIALIST (hash 93V3V54Y, New Logo) as additional Dec role. · 2026-12-02 PATCH 3: moved 2 HC / 1 role(s) from Additional into SoM per Chris (no Additional for December). SoM: 26 HC / 14 roles."
+  "_generated": "2026-12-03",
+  "_note": "First Dec refresh. SoM = 24 HC on 13 roles (12 open + 1 paused + 11 OA pending-start). Dec events: 2 Started (Benedict Rivera X98R5V8R, MARK ESCAT 8XR33R4R, both Dec 1); 1 withdrawal (Joan Espinosa Y676VV35 Dec 1 — OA stage); 1 new Job Offer (Leilani Aguilar Y676VV35) + 1 new Ongoing Contract (Norelie Villar Y676VV35) treated as Joan replacement + 1 net additional HC. Pipeline reconcile 25 = 24 + 1 − 0. · 2026-12-02 PATCH: Benedict Rion Rivera + MARK ESCAT actual start 2026-12-14 (not 12-01); 5 ADAUGEO Y676 cohort start 2026-12-03 (not 12-10); Joshua B. Cariño start 2026-12-07 (was null). Pipeline: started 2 → 0, offerAccepted 10 → 12. · 2026-12-02 PATCH 2: Leilani FJO + NORELIE OC startDate -> 2026-12-10. Added THATCHER TECHNOLOGY GROUP CLIENT CARE AI SPECIALIST (hash 93V3V54Y, New Logo) as additional Dec role. · 2026-12-02 PATCH 3: moved 2 HC / 1 role(s) from Additional into SoM per Chris (no Additional for December). SoM: 26 HC / 14 roles. · 2026-12-03 PM PATCH: Dec 3 FJO events — Jasper Emil Buquis (JCPS Jr 5W783R6R) + Juanito Jr. Capule (JCPS Sr RYW93R7R) offer_at 2026-12-03. Y676: Leilani Aguilar FJO->OC and NORELIE VILLAR OC->OA (hired 2026-12-02). Auto-promoted 7 Y676 OA->Started per Chris-approved startDate 2026-12-03 (JINO, Renaliza, JPBD, Mary Grace, Braille, Mayce, Nonelyn). Pipeline: open 11->9, FJO 1->2, OC 1->1, OA 12->6, Started 0->7."
 }

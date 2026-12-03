@@ -1,7 +1,6 @@
 {
-  "_generated": "2026-12-02",
+  "_generated": "2026-12-03",
   "_source": "https://docs.google.com/spreadsheets/d/18a_f9hO4RszZbJnJlhhvK5KIkkT-u3LWrk0fmaikJnI/edit?gid=1908017171",
-  "_refresh": "Dec 2 2026 — Drive re-pull confirms 54 rows (A1:U55) on the 'Talent Nurture list' tab; no delta vs prior pull.",
   "total": 54,
   "stages": [
     {
@@ -40,5 +39,6 @@
       "dropOff": 0,
       "inProgress": 0
     }
-  ]
+  ],
+  "_refresh": "Dec 3 2026 \u2014 Drive re-pull (xlsx+ods): 54 rows on 'Talent Nurture list', 6 column-shifted rows corrected by the parser. Pivot Table 3 total 54 reconciles (its Pass 16 + Yes 5 split is the shift artifact; corrected Pass = 21). Only row-level change vs Dec 2: one STATUS set to 'For Initial', no funnel-stage movement."
 }

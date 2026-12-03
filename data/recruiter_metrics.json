@@ -1,5 +1,5 @@
 {
- "_generated": "2026-12-02",
+ "_generated": "2026-12-03",
  "_source": "Manatal matches Jan 1 - 2026-12-02 (.cache/rm_matches_1127_run2.json baseline + API delta Nov 25 -> Dec 2), attributed at the CANDIDATE level: candidate_id in data/recruiter_override.json -> tracker recruiter; otherwise most-recent match.owner mapped via RECRUITER_MAP.",
  "_methodology": "Rank-rollup per (recruiter, candidate). Stage ranks: Initial Interview=1, Client Endorsement=2, Client Interview=3, Job Offer=4, Offer Accepted/Ongoing=5, Started=6. A rank-K match emits events at ranks 1..K, dated per stage: rank1 interview_at, rank2 submitted_at, rank3 interview_at, rank4 offer_at, rank5 offer_at (fallback hired_at) - the offer_accepted date, NOT the move-to-Started date, since Manatal's hired_at fires on the Started transition and can drift days after acceptance, misbucketing late-month accepteds - rank6 updated_at. Each falls back to updated_at when null. Per (recruiter, month, rank), unique candidates are counted after rollup - guaranteeing Int >= End >= CP >= Off >= Hire >= Start. Attribution is CANDIDATE-LEVEL (not per match): a candidate's entire funnel activity is credited to a single recruiter, so the same candidate never appears under two recruiters. YTD totals are unique-candidate counts at each rank (never a sum of monthly buckets).",
  "_dataQuality": {
@@ -55,7 +55,7 @@
   "monotonicityFailures": [],
   "partialMonth": {
    "month": "2026-12",
-   "daysElapsed": 2,
+   "daysElapsed": 3,
    "daysInMonth": 31
   }
  },
@@ -434,7 +434,7 @@
     "interviews": 175,
     "endorsed": 71,
     "clientPass": 58,
-    "offers": 29,
+    "offers": 30,
     "hires": 27,
     "starts": 21
    },
@@ -600,15 +600,20 @@
     {
      "month": "2026-12",
      "label": "Dec 2026",
-     "interviews": 2,
-     "endorsed": 2,
-     "clientPass": 2,
-     "offers": 2,
+     "interviews": 3,
+     "endorsed": 3,
+     "clientPass": 3,
+     "offers": 3,
      "hires": 1,
      "starts": 0,
      "partial": true,
-     "daysElapsed": 2,
-     "daysInMonth": 31
+     "daysElapsed": 3,
+     "daysInMonth": 31,
+     "intToEnd": 100.0,
+     "intToHire": 33.3,
+     "endToClientPass": 100.0,
+     "endToHire": 33.3,
+     "offerToStart": 0.0
     }
    ]
   },
@@ -976,7 +981,9 @@
      "starts": 0,
      "partial": true,
      "daysElapsed": 2,
-     "daysInMonth": 31
+     "daysInMonth": 31,
+     "intToEnd": 0.0,
+     "intToHire": 0.0
     }
    ]
   },
@@ -1160,7 +1167,12 @@
      "starts": 2,
      "partial": true,
      "daysElapsed": 2,
-     "daysInMonth": 31
+     "daysInMonth": 31,
+     "intToEnd": 100.0,
+     "intToHire": 50.0,
+     "endToClientPass": 100.0,
+     "endToHire": 50.0,
+     "offerToStart": 100.0
     }
    ]
   },
@@ -1170,7 +1182,7 @@
     "interviews": 202,
     "endorsed": 79,
     "clientPass": 47,
-    "offers": 24,
+    "offers": 25,
     "hires": 24,
     "starts": 17
    },
@@ -1336,15 +1348,20 @@
     {
      "month": "2026-12",
      "label": "Dec 2026",
-     "interviews": 0,
-     "endorsed": 0,
-     "clientPass": 0,
-     "offers": 0,
+     "interviews": 1,
+     "endorsed": 1,
+     "clientPass": 1,
+     "offers": 1,
      "hires": 0,
      "starts": 0,
      "partial": true,
-     "daysElapsed": 2,
-     "daysInMonth": 31
+     "daysElapsed": 3,
+     "daysInMonth": 31,
+     "intToEnd": 100.0,
+     "intToHire": 0.0,
+     "endToClientPass": 100.0,
+     "endToHire": 0.0,
+     "offerToStart": 0.0
     }
    ]
   }
@@ -1355,5 +1372,6 @@
   "Position type is per-candidate across their jobs' justification; a candidate active on multiple types counts in each."
  ],
  "_note_override": "Per-candidate tracker override applied to ALL funnel stages (not just hires) to guarantee monotonicity per recruiter/month. Tracker-listed candidates get 100% of their funnel activity credited to the tracker recruiter; non-tracker candidates use match.owner (most-recent, candidate-level).",
- "_note_rank5_fix": "2026-09-23: rank-5 (Hire) events now dated by offer_at first, hired_at as fallback (was hired_at first). Manatal's hired_at fires when a candidate is moved to the Started stage and can drift 1-3 days after offer acceptance, misbucketing late-month accepteds into the following month."
+ "_note_rank5_fix": "2026-09-23: rank-5 (Hire) events now dated by offer_at first, hired_at as fallback (was hired_at first). Manatal's hired_at fires when a candidate is moved to the Started stage and can drift 1-3 days after offer acceptance, misbucketing late-month accepteds into the following month.",
+ "_updateNote": "2026-12-03 PM: +1 Iyah offer (Juanito Capule, JCPS Sr), +1 Other offer (Jasper Buquis, JCPS Jr, owner 89009)"
 }

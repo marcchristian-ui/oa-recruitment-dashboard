@@ -1,13 +1,13 @@
 {
-  "_generated": "2026-12-02",
-  "_note": "Dec 2 2026 refresh (first Dec run). Six-stage pipeline: Initial Interview -> Client Endorsement -> Client Interview -> Job Offer -> Ongoing Contract -> Offer Accepted. Delta from Nov 25 override: (a) 2 Dec starters — Benedict Rion Rivera (X98R5V8R) and MARK ESCAT (8XR33R4R), both hired_at 2026-12-01 on new MIRION Billing roles after moving off Y677VVX5; (b) Joan Espinosa (Y676VV35) withdrew from Offer Accepted 2026-12-01; (c) Leilani Aguilar (Y676VV35) CI->Job Offer 2026-12-01 and Norelie Villar (Y676VV35) CI->Ongoing Contract 2026-12-01; (d) GAVBIZ: VENAICA + SAMUEL CE->CI 2026-12-01; (e) BLUESKY X97956W3 all three CE candidates (XYRUS, Sherryll, Rhollet) dropped 2026-12-02; (f) PARISA: JABRIEL + JASMIN dropped 2026-12-02, XIAN DY + April Anne Abenio new II; (g) JCPS Junior: Lester + Jasper CE->CI, John Adrian II->CE; Senior: Rhine Vasquez + Melchor Mendoza new II, Juanito Capule new CI.",
+  "_generated": "2026-12-03",
+  "_note": "Dec 2 2026 refresh (first Dec run). Six-stage pipeline: Initial Interview -> Client Endorsement -> Client Interview -> Job Offer -> Ongoing Contract -> Offer Accepted. Delta from Nov 25 override: (a) 2 Dec starters — Benedict Rion Rivera (X98R5V8R) and MARK ESCAT (8XR33R4R), both hired_at 2026-12-01 on new MIRION Billing roles after moving off Y677VVX5; (b) Joan Espinosa (Y676VV35) withdrew from Offer Accepted 2026-12-01; (c) Leilani Aguilar (Y676VV35) CI->Job Offer 2026-12-01 and Norelie Villar (Y676VV35) CI->Ongoing Contract 2026-12-01; (d) GAVBIZ: VENAICA + SAMUEL CE->CI 2026-12-01; (e) BLUESKY X97956W3 all three CE candidates (XYRUS, Sherryll, Rhollet) dropped 2026-12-02; (f) PARISA: JABRIEL + JASMIN dropped 2026-12-02, XIAN DY + April Anne Abenio new II; (g) JCPS Junior: Lester + Jasper CE->CI, John Adrian II->CE; Senior: Rhine Vasquez + Melchor Mendoza new II, Juanito Capule new CI. · 2026-12-03 PM: Dec 3 FJO events — Jasper Buquis (JCPS Jr) + Juanito Capule (JCPS Sr), both offer_at 2026-12-03. Y676: Leilani FJO->OC, Norelie OC->OA on 2026-12-02.",
   "roles": [
     {
       "client": "MIRION (NUCMED)",
       "role": "BILLING ANALYST (SoM carryover — Benedict started 12/1)",
       "hc": 1,
       "opened": "2026-09-02",
-      "days": 91,
+      "days": 92,
       "type": "Ramp",
       "initialInterview": [
         {
@@ -31,7 +31,7 @@
       "role": "PART-TIME E-COMMERCE SPECIALIST",
       "hc": 1,
       "opened": "2026-09-22",
-      "days": 71,
+      "days": 72,
       "type": "Backfill",
       "initialInterview": [
         {
@@ -71,7 +71,7 @@
       "role": "HUBSPOT CRM COORDINATOR (PAUSED — on hold)",
       "hc": 1,
       "opened": "2026-09-23",
-      "days": 70,
+      "days": 71,
       "type": "Ramp",
       "initialInterview": [
         {
@@ -111,7 +111,7 @@
       "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION (2 of 7 HC open)",
       "hc": 2,
       "opened": "2026-10-06",
-      "days": 57,
+      "days": 58,
       "type": "Ramp",
       "initialInterview": [],
       "clientEndorsement": [],
@@ -130,7 +130,7 @@
       "role": "CREATOR PARTNERSHIPS & PR COORDINATOR",
       "hc": 2,
       "opened": "2026-10-09",
-      "days": 54,
+      "days": 55,
       "type": "New Logo",
       "initialInterview": [
         {
@@ -159,24 +159,19 @@
     },
     {
       "client": "ADAUGEO",
-      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION (13 HC — Joan withdrew 12/1, Leilani JO 12/1, Norelie OC 12/1)",
+      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION (Leilani FJO->OC 12/2, Norelie OC->OA 12/2, 7 OA->Started 12/3)",
       "hc": 13,
       "opened": "2026-10-09",
-      "days": 54,
+      "days": 55,
       "type": "Ramp",
       "initialInterview": [],
       "clientEndorsement": [],
       "clientInterview": [],
-      "jobOffer": [
-        {
-          "name": "Leilani D.P. Aguilar",
-          "movedAt": "2026-12-01"
-        }
-      ],
+      "jobOffer": [],
       "ongoingContract": [
         {
-          "name": "NORELIE D. VILLAR",
-          "movedAt": "2026-12-01"
+          "name": "Leilani D.P. Aguilar",
+          "movedAt": "2026-12-02"
         }
       ],
       "offerAccepted": [
@@ -211,6 +206,10 @@
         {
           "name": "Renaliza B. Pavo",
           "movedAt": "2026-10-21"
+        },
+        {
+          "name": "NORELIE D. VILLAR",
+          "movedAt": "2026-12-02"
         }
       ]
     },
@@ -219,7 +218,7 @@
       "role": "SOCIAL MEDIA SPECIALIST & COPYWRITER (all 3 CE candidates dropped 12/2)",
       "hc": 1,
       "opened": "2026-10-16",
-      "days": 47,
+      "days": 48,
       "type": "Ramp",
       "initialInterview": [],
       "clientEndorsement": [],
@@ -233,7 +232,7 @@
       "role": "BILLING ANALYST (SoM carryover — MARK ESCAT started 12/1)",
       "hc": 1,
       "opened": "2026-10-27",
-      "days": 36,
+      "days": 37,
       "type": "Ramp",
       "initialInterview": [],
       "clientEndorsement": [],
@@ -252,7 +251,7 @@
       "role": "INTEGRATION ENGINEER (Joshua OA pending start)",
       "hc": 1,
       "opened": "2026-11-06",
-      "days": 26,
+      "days": 27,
       "type": "Backfill",
       "initialInterview": [],
       "clientEndorsement": [],
@@ -271,7 +270,7 @@
       "role": "BILLING ANALYST (req 5W7984R3 — Clariza OA start 2027-01-07)",
       "hc": 1,
       "opened": "2026-11-10",
-      "days": 22,
+      "days": 23,
       "type": "Backfill",
       "initialInterview": [
         {
@@ -304,7 +303,7 @@
       "role": "JUNIOR MECHANICAL BUILDING SERVICES ENGINEER",
       "hc": 2,
       "opened": "2026-11-18",
-      "days": 14,
+      "days": 15,
       "type": "New Logo",
       "initialInterview": [
         {
@@ -342,13 +341,14 @@
         {
           "name": "Lester Josef Suarez",
           "movedAt": "2026-11-26"
-        },
-        {
-          "name": "Jasper Emil Buquis",
-          "movedAt": "2026-11-26"
         }
       ],
-      "jobOffer": [],
+      "jobOffer": [
+        {
+          "name": "Jasper Emil Buquis",
+          "movedAt": "2026-12-03"
+        }
+      ],
       "ongoingContract": [],
       "offerAccepted": []
     },
@@ -357,7 +357,7 @@
       "role": "SENIOR MECHANICAL BUILDING SERVICES ENGINEER",
       "hc": 1,
       "opened": "2026-11-19",
-      "days": 13,
+      "days": 14,
       "type": "New Logo",
       "initialInterview": [
         {
@@ -374,13 +374,13 @@
         }
       ],
       "clientEndorsement": [],
-      "clientInterview": [
+      "clientInterview": [],
+      "jobOffer": [
         {
           "name": "Juanito Jr. Capule",
-          "movedAt": "2026-11-26"
+          "movedAt": "2026-12-03"
         }
       ],
-      "jobOffer": [],
       "ongoingContract": [],
       "offerAccepted": []
     },
@@ -389,7 +389,7 @@
       "role": "BILLING ANALYST (backfill — opened 11/20)",
       "hc": 1,
       "opened": "2026-11-20",
-      "days": 12,
+      "days": 13,
       "type": "Backfill",
       "initialInterview": [
         {
