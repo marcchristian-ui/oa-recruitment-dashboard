@@ -1,9 +1,9 @@
 {
-  "totalOpen": 12,
-  "startOfMonth": 27,
-  "startOfMonthRoles": 14,
-  "additionalInMonth": 0,
-  "additionalInMonthRoles": 0,
+  "totalOpen": 13,
+  "startOfMonth": 21,
+  "startOfMonthRoles": 13,
+  "additionalInMonth": 1,
+  "additionalInMonthRoles": 1,
   "monthlyTarget": 14,
   "pipeline": {
     "open": 9,
@@ -444,13 +444,13 @@
       "hash": "W3957Y66"
     },
     {
-      "hash": "93V3V54Y",
-      "client": "THATCHER TECHNOLOGY GROUP",
-      "role": "CLIENT CARE AI SPECIALIST",
+      "hash": "8XR683WV",
+      "client": "LINEAR LIGHTNING MIAMI",
+      "role": "DRAFTER / AUTOCAD SPECIALIST",
       "headcount": 1,
       "type": "New Logo",
-      "opened": "2026-12-02",
-      "days": 5,
+      "opened": "2026-12-07",
+      "days": 0,
       "status": "active"
     }
   ],
@@ -484,12 +484,12 @@
         "hash": "5W783R6R"
       },
       {
-        "jobHash": "93V3V54Y",
-        "client": "THATCHER TECHNOLOGY GROUP",
-        "role": "CLIENT CARE AI SPECIALIST",
+        "jobHash": "8XR683WV",
+        "client": "LINEAR LIGHTNING MIAMI",
+        "role": "DRAFTER / AUTOCAD SPECIALIST",
         "headcount": 1,
-        "opened": "2026-12-02",
-        "days": 5
+        "opened": "2026-12-07",
+        "days": 0
       }
     ],
     "rampJobs": [
@@ -609,12 +609,12 @@
         "hash": "Y677VVX5"
       },
       {
-        "jobHash": "93V3V54Y",
-        "client": "THATCHER TECHNOLOGY GROUP",
-        "role": "CLIENT CARE AI SPECIALIST",
+        "jobHash": "8XR683WV",
+        "client": "LINEAR LIGHTNING MIAMI",
+        "role": "DRAFTER / AUTOCAD SPECIALIST",
         "headcount": 1,
-        "openedDate": "2026-12-02",
-        "days": 5,
+        "openedDate": "2026-12-07",
+        "days": 0,
         "type": "New Logo"
       }
     ]
@@ -626,5 +626,5 @@
   "operationalHcStart": 280,
   "targetFormula": "5% of operational HC (start of Dec) — estimated 271 Nov SoM + 9 Nov starters = 280; no verified departures",
   "_generated": "2026-12-07",
-  "_note": "Dec 7 refresh (Day 7). Events since 12/3: (a) Joshua B. Cariño (DEMAND BRIDGE W3957Y66) auto-promoted OA->Started today per Chris-preserved startDate 2026-12-07; somCarryOver W3957Y66 status oa-pending-start->won. Pipeline: offerAccepted 6->5, started 7->8. (b) Juanito Jr. Capule (JCPS Sr RYW93R7R) withdrew from Job Offer 2026-12-04 (Manatal dropped_at); removed from inOfferRoles, added to withdrawals, role reopens. Pipeline: forJobOffer 2->1, open 9->10. (c) Elgin Macadildig (GAVBIZ 5W8XW6R3) moved CI->Ongoing Contract 2026-12-04 (new transition in-progress; role remains active, no HC impact yet since OC pending). (d) JERALD BRIONES new CE on Y676VV35 2026-12-04. (e) DAVE MERINO new CE on THATCHER 93V3V54Y 2026-12-07. Reconcile: open 10 + FJO 1 + OC 1 + OA 5 + Started 8 + Paused 1 = 26 = SoM 26 + Add 0 - 0 ClosedLost = 26. ALL preserved start dates respected. backfillCount 4->3 (Elgin OC counted via GAVBIZ which stays listed as backfillJob but 5W7984R3 also stays). Actually recount: 5W8XW6R3, Y677VVX5, 5W7984R3 = 3 backfill jobs (W3957Y66 removed since won). · 2026-12-07 PATCH: Carla OA->Started 12-03; Kenneth Ramos added Started 12-03 (prev. in Oct/Nov wrongly); SoM 26->27. · 2026-12-07 PATCH: Elgin Macadildig GAVBIZ -> Ongoing Contract (open -1, OC +1); 5W8XW6R3 won."
+  "_note": "Dec 7 refresh (Day 7). Events since 12/3: (a) Joshua B. Cariño (DEMAND BRIDGE W3957Y66) auto-promoted OA->Started today per Chris-preserved startDate 2026-12-07; somCarryOver W3957Y66 status oa-pending-start->won. Pipeline: offerAccepted 6->5, started 7->8. (b) Juanito Jr. Capule (JCPS Sr RYW93R7R) withdrew from Job Offer 2026-12-04 (Manatal dropped_at); removed from inOfferRoles, added to withdrawals, role reopens. Pipeline: forJobOffer 2->1, open 9->10. (c) Elgin Macadildig (GAVBIZ 5W8XW6R3) moved CI->Ongoing Contract 2026-12-04 (new transition in-progress; role remains active, no HC impact yet since OC pending). (d) JERALD BRIONES new CE on Y676VV35 2026-12-04. (e) DAVE MERINO new CE on THATCHER 93V3V54Y 2026-12-07. Reconcile: open 10 + FJO 1 + OC 1 + OA 5 + Started 8 + Paused 1 = 26 = SoM 26 + Add 0 - 0 ClosedLost = 26. ALL preserved start dates respected. backfillCount 4->3 (Elgin OC counted via GAVBIZ which stays listed as backfillJob but 5W7984R3 also stays). Actually recount: 5W8XW6R3, Y677VVX5, 5W7984R3 = 3 backfill jobs (W3957Y66 removed since won). · 2026-12-07 PATCH: Carla OA->Started 12-03; Kenneth Ramos added Started 12-03 (prev. in Oct/Nov wrongly); SoM 26->27. · 2026-12-07 PATCH: Elgin Macadildig GAVBIZ -> Ongoing Contract (open -1, OC +1); 5W8XW6R3 won. · 2026-12-07 PATCH: SoM=21 per Chris; THATCHER removed entirely (not SoM, not Additional). Pipeline open -1. · 2026-12-07 PATCH: added LINEAR LIGHTNING MIAMI (8XR683WV DRAFTER/AUTOCAD, 1 HC, new client logo) as Additional. Add=1, pipeline.open +1."
 }
