@@ -1,23 +1,23 @@
 {
- "_generated": "2026-12-03",
- "_source": "Manatal matches Jan 1 - 2026-12-02 (.cache/rm_matches_1127_run2.json baseline + API delta Nov 25 -> Dec 2), attributed at the CANDIDATE level: candidate_id in data/recruiter_override.json -> tracker recruiter; otherwise most-recent match.owner mapped via RECRUITER_MAP.",
+ "_generated": "2026-12-07",
+ "_source": "Manatal matches Jan 1 - 2026-12-07 (rm_matches_1204_run1.json baseline + API delta Dec 4 -> Dec 7), attributed at the CANDIDATE level: candidate_id in data/recruiter_override.json -> tracker recruiter; otherwise most-recent match.owner mapped via RECRUITER_MAP.",
  "_methodology": "Rank-rollup per (recruiter, candidate). Stage ranks: Initial Interview=1, Client Endorsement=2, Client Interview=3, Job Offer=4, Offer Accepted/Ongoing=5, Started=6. A rank-K match emits events at ranks 1..K, dated per stage: rank1 interview_at, rank2 submitted_at, rank3 interview_at, rank4 offer_at, rank5 offer_at (fallback hired_at) - the offer_accepted date, NOT the move-to-Started date, since Manatal's hired_at fires on the Started transition and can drift days after acceptance, misbucketing late-month accepteds - rank6 updated_at. Each falls back to updated_at when null. Per (recruiter, month, rank), unique candidates are counted after rollup - guaranteeing Int >= End >= CP >= Off >= Hire >= Start. Attribution is CANDIDATE-LEVEL (not per match): a candidate's entire funnel activity is credited to a single recruiter, so the same candidate never appears under two recruiters. YTD totals are unique-candidate counts at each rank (never a sum of monthly buckets).",
  "_dataQuality": {
-  "totalMatchesFromAPI": 1959,
-  "matchesAfterExclusions": 1582,
-  "uniqueCandidatesKept": 1530,
+  "totalMatchesFromAPI": 2099,
+  "matchesAfterExclusions": 1722,
+  "uniqueCandidatesKept": 1568,
   "exclusionsDropped": {
    "oa": 337,
    "exclude_hashes": 40
   },
   "candidatesByRecruiter": {
-   "Alan": 257,
-   "Louie": 174,
+   "Alan": 252,
+   "Louie": 193,
    "Iyah": 175,
-   "Joberth": 201,
-   "Mark": 267,
-   "Khamz": 254,
-   "Other": 202
+   "Joberth": 194,
+   "Mark": 264,
+   "Khamz": 270,
+   "Other": 220
   },
   "matchesByRecruiter": {
    "Alan": 258,
@@ -44,18 +44,18 @@
    "Other": 24
   },
   "newHiresYTD": {
-   "Alan": 18,
-   "Louie": 25,
-   "Iyah": 26,
-   "Joberth": 27,
-   "Mark": 22,
-   "Khamz": 42,
-   "Other": 24
+   "Alan": 14,
+   "Louie": 21,
+   "Iyah": 19,
+   "Joberth": 20,
+   "Mark": 17,
+   "Khamz": 58,
+   "Other": 41
   },
   "monotonicityFailures": [],
   "partialMonth": {
    "month": "2026-12",
-   "daysElapsed": 3,
+   "daysElapsed": 7,
    "daysInMonth": 31
   }
  },
@@ -1373,5 +1373,856 @@
  ],
  "_note_override": "Per-candidate tracker override applied to ALL funnel stages (not just hires) to guarantee monotonicity per recruiter/month. Tracker-listed candidates get 100% of their funnel activity credited to the tracker recruiter; non-tracker candidates use match.owner (most-recent, candidate-level).",
  "_note_rank5_fix": "2026-09-23: rank-5 (Hire) events now dated by offer_at first, hired_at as fallback (was hired_at first). Manatal's hired_at fires when a candidate is moved to the Started stage and can drift 1-3 days after offer acceptance, misbucketing late-month accepteds into the following month.",
- "_updateNote": "2026-12-03 PM: +1 Iyah offer (Juanito Capule, JCPS Sr), +1 Other offer (Jasper Buquis, JCPS Jr, owner 89009)"
+ "_updateNote": "2026-12-03 PM: +1 Iyah offer (Juanito Capule, JCPS Sr), +1 Other offer (Jasper Buquis, JCPS Jr, owner 89009)",
+ "monthly": {
+  "Alan": [
+   {
+    "month": "2026-01",
+    "interviews": 23,
+    "endorsed": 19,
+    "clientPass": 10,
+    "offers": 4,
+    "hires": 4,
+    "starts": 4
+   },
+   {
+    "month": "2026-02",
+    "interviews": 40,
+    "endorsed": 17,
+    "clientPass": 5,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-03",
+    "interviews": 36,
+    "endorsed": 26,
+    "clientPass": 10,
+    "offers": 2,
+    "hires": 2,
+    "starts": 2
+   },
+   {
+    "month": "2026-04",
+    "interviews": 18,
+    "endorsed": 11,
+    "clientPass": 4,
+    "offers": 1,
+    "hires": 1,
+    "starts": 1
+   },
+   {
+    "month": "2026-05",
+    "interviews": 12,
+    "endorsed": 10,
+    "clientPass": 5,
+    "offers": 1,
+    "hires": 1,
+    "starts": 1
+   },
+   {
+    "month": "2026-06",
+    "interviews": 6,
+    "endorsed": 3,
+    "clientPass": 1,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-07",
+    "interviews": 25,
+    "endorsed": 14,
+    "clientPass": 8,
+    "offers": 1,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-08",
+    "interviews": 34,
+    "endorsed": 24,
+    "clientPass": 18,
+    "offers": 1,
+    "hires": 1,
+    "starts": 1
+   },
+   {
+    "month": "2026-09",
+    "interviews": 18,
+    "endorsed": 7,
+    "clientPass": 1,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-10",
+    "interviews": 28,
+    "endorsed": 11,
+    "clientPass": 7,
+    "offers": 4,
+    "hires": 4,
+    "starts": 4
+   },
+   {
+    "month": "2026-11",
+    "interviews": 13,
+    "endorsed": 6,
+    "clientPass": 1,
+    "offers": 1,
+    "hires": 1,
+    "starts": 0
+   },
+   {
+    "month": "2026-12",
+    "interviews": 0,
+    "endorsed": 0,
+    "clientPass": 0,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0,
+    "partial": true,
+    "daysElapsed": 7,
+    "daysInMonth": 31
+   }
+  ],
+  "Louie": [
+   {
+    "month": "2026-01",
+    "interviews": 21,
+    "endorsed": 13,
+    "clientPass": 6,
+    "offers": 1,
+    "hires": 1,
+    "starts": 1
+   },
+   {
+    "month": "2026-02",
+    "interviews": 10,
+    "endorsed": 6,
+    "clientPass": 4,
+    "offers": 1,
+    "hires": 1,
+    "starts": 1
+   },
+   {
+    "month": "2026-03",
+    "interviews": 4,
+    "endorsed": 4,
+    "clientPass": 4,
+    "offers": 4,
+    "hires": 4,
+    "starts": 4
+   },
+   {
+    "month": "2026-04",
+    "interviews": 13,
+    "endorsed": 9,
+    "clientPass": 3,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-05",
+    "interviews": 19,
+    "endorsed": 14,
+    "clientPass": 8,
+    "offers": 6,
+    "hires": 5,
+    "starts": 4
+   },
+   {
+    "month": "2026-06",
+    "interviews": 12,
+    "endorsed": 4,
+    "clientPass": 4,
+    "offers": 2,
+    "hires": 2,
+    "starts": 2
+   },
+   {
+    "month": "2026-07",
+    "interviews": 15,
+    "endorsed": 8,
+    "clientPass": 6,
+    "offers": 1,
+    "hires": 1,
+    "starts": 1
+   },
+   {
+    "month": "2026-08",
+    "interviews": 21,
+    "endorsed": 5,
+    "clientPass": 5,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-09",
+    "interviews": 21,
+    "endorsed": 14,
+    "clientPass": 13,
+    "offers": 5,
+    "hires": 5,
+    "starts": 4
+   },
+   {
+    "month": "2026-10",
+    "interviews": 23,
+    "endorsed": 9,
+    "clientPass": 5,
+    "offers": 1,
+    "hires": 1,
+    "starts": 1
+   },
+   {
+    "month": "2026-11",
+    "interviews": 25,
+    "endorsed": 1,
+    "clientPass": 1,
+    "offers": 1,
+    "hires": 1,
+    "starts": 1
+   },
+   {
+    "month": "2026-12",
+    "interviews": 12,
+    "endorsed": 0,
+    "clientPass": 0,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0,
+    "partial": true,
+    "daysElapsed": 7,
+    "daysInMonth": 31
+   }
+  ],
+  "Iyah": [
+   {
+    "month": "2026-01",
+    "interviews": 0,
+    "endorsed": 0,
+    "clientPass": 0,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-02",
+    "interviews": 0,
+    "endorsed": 0,
+    "clientPass": 0,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-03",
+    "interviews": 0,
+    "endorsed": 0,
+    "clientPass": 0,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-04",
+    "interviews": 5,
+    "endorsed": 5,
+    "clientPass": 4,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-05",
+    "interviews": 7,
+    "endorsed": 4,
+    "clientPass": 3,
+    "offers": 2,
+    "hires": 2,
+    "starts": 2
+   },
+   {
+    "month": "2026-06",
+    "interviews": 8,
+    "endorsed": 4,
+    "clientPass": 2,
+    "offers": 1,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-07",
+    "interviews": 10,
+    "endorsed": 4,
+    "clientPass": 3,
+    "offers": 1,
+    "hires": 1,
+    "starts": 1
+   },
+   {
+    "month": "2026-08",
+    "interviews": 22,
+    "endorsed": 6,
+    "clientPass": 4,
+    "offers": 1,
+    "hires": 1,
+    "starts": 1
+   },
+   {
+    "month": "2026-09",
+    "interviews": 31,
+    "endorsed": 8,
+    "clientPass": 8,
+    "offers": 1,
+    "hires": 1,
+    "starts": 1
+   },
+   {
+    "month": "2026-10",
+    "interviews": 64,
+    "endorsed": 22,
+    "clientPass": 19,
+    "offers": 5,
+    "hires": 5,
+    "starts": 3
+   },
+   {
+    "month": "2026-11",
+    "interviews": 18,
+    "endorsed": 6,
+    "clientPass": 5,
+    "offers": 4,
+    "hires": 4,
+    "starts": 4
+   },
+   {
+    "month": "2026-12",
+    "interviews": 11,
+    "endorsed": 7,
+    "clientPass": 6,
+    "offers": 6,
+    "hires": 5,
+    "starts": 3,
+    "partial": true,
+    "daysElapsed": 7,
+    "daysInMonth": 31
+   }
+  ],
+  "Joberth": [
+   {
+    "month": "2026-01",
+    "interviews": 41,
+    "endorsed": 11,
+    "clientPass": 4,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-02",
+    "interviews": 32,
+    "endorsed": 12,
+    "clientPass": 9,
+    "offers": 5,
+    "hires": 4,
+    "starts": 4
+   },
+   {
+    "month": "2026-03",
+    "interviews": 14,
+    "endorsed": 8,
+    "clientPass": 6,
+    "offers": 6,
+    "hires": 6,
+    "starts": 6
+   },
+   {
+    "month": "2026-04",
+    "interviews": 19,
+    "endorsed": 10,
+    "clientPass": 4,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-05",
+    "interviews": 14,
+    "endorsed": 2,
+    "clientPass": 0,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-06",
+    "interviews": 10,
+    "endorsed": 7,
+    "clientPass": 5,
+    "offers": 2,
+    "hires": 2,
+    "starts": 1
+   },
+   {
+    "month": "2026-07",
+    "interviews": 37,
+    "endorsed": 11,
+    "clientPass": 10,
+    "offers": 3,
+    "hires": 3,
+    "starts": 2
+   },
+   {
+    "month": "2026-08",
+    "interviews": 17,
+    "endorsed": 7,
+    "clientPass": 5,
+    "offers": 1,
+    "hires": 1,
+    "starts": 0
+   },
+   {
+    "month": "2026-09",
+    "interviews": 2,
+    "endorsed": 2,
+    "clientPass": 2,
+    "offers": 2,
+    "hires": 2,
+    "starts": 2
+   },
+   {
+    "month": "2026-10",
+    "interviews": 12,
+    "endorsed": 4,
+    "clientPass": 2,
+    "offers": 1,
+    "hires": 1,
+    "starts": 0
+   },
+   {
+    "month": "2026-11",
+    "interviews": 0,
+    "endorsed": 0,
+    "clientPass": 0,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-12",
+    "interviews": 3,
+    "endorsed": 3,
+    "clientPass": 1,
+    "offers": 1,
+    "hires": 1,
+    "starts": 1,
+    "partial": true,
+    "daysElapsed": 7,
+    "daysInMonth": 31
+   }
+  ],
+  "Mark": [
+   {
+    "month": "2026-01",
+    "interviews": 20,
+    "endorsed": 9,
+    "clientPass": 7,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-02",
+    "interviews": 29,
+    "endorsed": 16,
+    "clientPass": 8,
+    "offers": 3,
+    "hires": 2,
+    "starts": 2
+   },
+   {
+    "month": "2026-03",
+    "interviews": 65,
+    "endorsed": 26,
+    "clientPass": 15,
+    "offers": 7,
+    "hires": 7,
+    "starts": 7
+   },
+   {
+    "month": "2026-04",
+    "interviews": 22,
+    "endorsed": 7,
+    "clientPass": 4,
+    "offers": 1,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-05",
+    "interviews": 22,
+    "endorsed": 10,
+    "clientPass": 3,
+    "offers": 2,
+    "hires": 2,
+    "starts": 2
+   },
+   {
+    "month": "2026-06",
+    "interviews": 21,
+    "endorsed": 8,
+    "clientPass": 3,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-07",
+    "interviews": 20,
+    "endorsed": 11,
+    "clientPass": 5,
+    "offers": 2,
+    "hires": 2,
+    "starts": 2
+   },
+   {
+    "month": "2026-08",
+    "interviews": 13,
+    "endorsed": 12,
+    "clientPass": 5,
+    "offers": 1,
+    "hires": 1,
+    "starts": 1
+   },
+   {
+    "month": "2026-09",
+    "interviews": 19,
+    "endorsed": 10,
+    "clientPass": 7,
+    "offers": 1,
+    "hires": 1,
+    "starts": 1
+   },
+   {
+    "month": "2026-10",
+    "interviews": 18,
+    "endorsed": 9,
+    "clientPass": 6,
+    "offers": 2,
+    "hires": 2,
+    "starts": 2
+   },
+   {
+    "month": "2026-11",
+    "interviews": 13,
+    "endorsed": 5,
+    "clientPass": 1,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-12",
+    "interviews": 1,
+    "endorsed": 0,
+    "clientPass": 0,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0,
+    "partial": true,
+    "daysElapsed": 7,
+    "daysInMonth": 31
+   }
+  ],
+  "Khamz": [
+   {
+    "month": "2026-01",
+    "interviews": 34,
+    "endorsed": 7,
+    "clientPass": 7,
+    "offers": 3,
+    "hires": 3,
+    "starts": 3
+   },
+   {
+    "month": "2026-02",
+    "interviews": 2,
+    "endorsed": 0,
+    "clientPass": 0,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-03",
+    "interviews": 19,
+    "endorsed": 14,
+    "clientPass": 10,
+    "offers": 9,
+    "hires": 9,
+    "starts": 9
+   },
+   {
+    "month": "2026-04",
+    "interviews": 11,
+    "endorsed": 7,
+    "clientPass": 4,
+    "offers": 1,
+    "hires": 1,
+    "starts": 1
+   },
+   {
+    "month": "2026-05",
+    "interviews": 23,
+    "endorsed": 11,
+    "clientPass": 11,
+    "offers": 6,
+    "hires": 6,
+    "starts": 5
+   },
+   {
+    "month": "2026-06",
+    "interviews": 44,
+    "endorsed": 16,
+    "clientPass": 12,
+    "offers": 3,
+    "hires": 3,
+    "starts": 0
+   },
+   {
+    "month": "2026-07",
+    "interviews": 38,
+    "endorsed": 28,
+    "clientPass": 25,
+    "offers": 21,
+    "hires": 21,
+    "starts": 20
+   },
+   {
+    "month": "2026-08",
+    "interviews": 22,
+    "endorsed": 14,
+    "clientPass": 10,
+    "offers": 7,
+    "hires": 6,
+    "starts": 6
+   },
+   {
+    "month": "2026-09",
+    "interviews": 31,
+    "endorsed": 5,
+    "clientPass": 4,
+    "offers": 1,
+    "hires": 1,
+    "starts": 1
+   },
+   {
+    "month": "2026-10",
+    "interviews": 26,
+    "endorsed": 7,
+    "clientPass": 7,
+    "offers": 2,
+    "hires": 2,
+    "starts": 1
+   },
+   {
+    "month": "2026-11",
+    "interviews": 20,
+    "endorsed": 10,
+    "clientPass": 10,
+    "offers": 5,
+    "hires": 5,
+    "starts": 0
+   },
+   {
+    "month": "2026-12",
+    "interviews": 9,
+    "endorsed": 4,
+    "clientPass": 4,
+    "offers": 1,
+    "hires": 1,
+    "starts": 0,
+    "partial": true,
+    "daysElapsed": 7,
+    "daysInMonth": 31
+   }
+  ],
+  "Other": [
+   {
+    "month": "2026-01",
+    "interviews": 25,
+    "endorsed": 5,
+    "clientPass": 2,
+    "offers": 2,
+    "hires": 2,
+    "starts": 2
+   },
+   {
+    "month": "2026-02",
+    "interviews": 29,
+    "endorsed": 14,
+    "clientPass": 4,
+    "offers": 0,
+    "hires": 0,
+    "starts": 0
+   },
+   {
+    "month": "2026-03",
+    "interviews": 33,
+    "endorsed": 17,
+    "clientPass": 12,
+    "offers": 3,
+    "hires": 3,
+    "starts": 3
+   },
+   {
+    "month": "2026-04",
+    "interviews": 18,
+    "endorsed": 6,
+    "clientPass": 2,
+    "offers": 2,
+    "hires": 2,
+    "starts": 2
+   },
+   {
+    "month": "2026-05",
+    "interviews": 23,
+    "endorsed": 12,
+    "clientPass": 12,
+    "offers": 12,
+    "hires": 12,
+    "starts": 12
+   },
+   {
+    "month": "2026-06",
+    "interviews": 4,
+    "endorsed": 2,
+    "clientPass": 2,
+    "offers": 1,
+    "hires": 1,
+    "starts": 1
+   },
+   {
+    "month": "2026-07",
+    "interviews": 9,
+    "endorsed": 5,
+    "clientPass": 3,
+    "offers": 2,
+    "hires": 2,
+    "starts": 2
+   },
+   {
+    "month": "2026-08",
+    "interviews": 7,
+    "endorsed": 6,
+    "clientPass": 4,
+    "offers": 3,
+    "hires": 3,
+    "starts": 3
+   },
+   {
+    "month": "2026-09",
+    "interviews": 23,
+    "endorsed": 10,
+    "clientPass": 10,
+    "offers": 2,
+    "hires": 2,
+    "starts": 1
+   },
+   {
+    "month": "2026-10",
+    "interviews": 9,
+    "endorsed": 4,
+    "clientPass": 4,
+    "offers": 4,
+    "hires": 4,
+    "starts": 3
+   },
+   {
+    "month": "2026-11",
+    "interviews": 38,
+    "endorsed": 11,
+    "clientPass": 6,
+    "offers": 6,
+    "hires": 6,
+    "starts": 6
+   },
+   {
+    "month": "2026-12",
+    "interviews": 7,
+    "endorsed": 6,
+    "clientPass": 6,
+    "offers": 6,
+    "hires": 5,
+    "starts": 5,
+    "partial": true,
+    "daysElapsed": 7,
+    "daysInMonth": 31
+   }
+  ]
+ },
+ "ytdTotals": {
+  "Alan": {
+   "interviews": 252,
+   "endorsed": 148,
+   "clientPass": 70,
+   "offers": 15,
+   "hires": 14,
+   "starts": 13
+  },
+  "Louie": {
+   "interviews": 193,
+   "endorsed": 86,
+   "clientPass": 58,
+   "offers": 22,
+   "hires": 21,
+   "starts": 19
+  },
+  "Iyah": {
+   "interviews": 175,
+   "endorsed": 65,
+   "clientPass": 53,
+   "offers": 21,
+   "hires": 19,
+   "starts": 15
+  },
+  "Joberth": {
+   "interviews": 194,
+   "endorsed": 76,
+   "clientPass": 47,
+   "offers": 21,
+   "hires": 20,
+   "starts": 16
+  },
+  "Mark": {
+   "interviews": 264,
+   "endorsed": 124,
+   "clientPass": 63,
+   "offers": 18,
+   "hires": 17,
+   "starts": 17
+  },
+  "Khamz": {
+   "interviews": 270,
+   "endorsed": 122,
+   "clientPass": 103,
+   "offers": 59,
+   "hires": 58,
+   "starts": 46
+  },
+  "Other": {
+   "interviews": 220,
+   "endorsed": 98,
+   "clientPass": 65,
+   "offers": 42,
+   "hires": 41,
+   "starts": 39
+  }
+ }
 }
