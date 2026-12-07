@@ -1923,16 +1923,20 @@ function drawOverview(){
   var addlR=DATA.additionalInMonthRoles||0;
   var tgt=DATA.monthlyTarget||0;
 
-  // Start-of-Month HC per Chris's rule (2026-12-02): count ONLY HC that is
-  // currently "open" (still recruiting) OR "hired but not yet started"
-  // (For Job Offer + Ongoing Contract + Offer Accepted with a future
-  // start date). Exclude Started (already working) and Paused (not in play).
-  // This reads the pipeline directly, so Nov OAs migrated into Dec's snapshot
-  // are counted once, never doubled by a prior-month sweep.
+  // Start-of-Month HC: authoritative value is DATA.startOfMonth (set in the
+  // snapshot and preserved across the month). Fall back to pipeline-derived
+  // count (open + FJO + OC + OA) only when startOfMonth is not set.
   var openHc = p.open||0;
   var hiredPendingHc = (p.forJobOffer||0) + (p.ongoingContract||0) + (p.offerAccepted||0);
-  var somDisplay = openHc + hiredPendingHc;
-  var somSubtitle = openHc + ' open HC + ' + hiredPendingHc + ' hired, pending start = ' + somDisplay + ' HC in play';
+  var somDisplay, somSubtitle;
+  if(typeof DATA.startOfMonth === 'number' && DATA.startOfMonth > 0){
+    somDisplay = DATA.startOfMonth;
+    var somRoles = DATA.startOfMonthRoles || 0;
+    somSubtitle = somRoles + ' role(s) carried into ' + moLabel() + ' · ' + openHc + ' still open + ' + hiredPendingHc + ' hired, pending start';
+  } else {
+    somDisplay = openHc + hiredPendingHc;
+    somSubtitle = openHc + ' open HC + ' + hiredPendingHc + ' hired, pending start = ' + somDisplay + ' HC in play';
+  }
 
   document.getElementById("monthSnap").innerHTML=
     kc("bl","Start-of-Month Open (HC)",somDisplay,somSubtitle)+
