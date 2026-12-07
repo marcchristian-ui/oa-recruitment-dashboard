@@ -1,6 +1,6 @@
 {
   "totalOpen": 15,
-  "startOfMonth": 9,
+  "startOfMonth": 8,
   "startOfMonthRoles": 9,
   "additionalInMonth": 31,
   "additionalInMonthRoles": 10,
@@ -10,7 +10,7 @@
     "forJobOffer": 0,
     "ongoingContract": 0,
     "offerAccepted": 1,
-    "started": 21,
+    "started": 20,
     "paused": 1
   },
   "pausedRoles": [
@@ -248,21 +248,6 @@
       "candidate": "Joan Espinosa",
       "jobHash": "Y676VV35",
       "jobHC": 13
-    },
-    {
-      "client": "ADAUGEO",
-      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION (10 HC opened 10/27)",
-      "headcount": 1,
-      "openedDate": "2026-10-27",
-      "offerDate": "2026-10-27",
-      "startDate": "2026-11-11",
-      "timeToHire": 0,
-      "timeToFill": 15,
-      "stage": "Started",
-      "type": "Ramp",
-      "candidate": "Kenneth Ramos",
-      "jobHash": "5W8593W3",
-      "jobHC": 7
     },
     {
       "client": "MIRION",
@@ -676,5 +661,6 @@
   "avgTimeToHire": 15,
   "avgTimeToFill": 41,
   "activeRequisitions": 15,
-  "activeRequisitionsRoles": 10
+  "activeRequisitionsRoles": 10,
+  "_note": " · 2026-12-07 PATCH: removed Kenneth Ramos (duplicate of Nov; true start 2026-12-03); SoM & pipeline.started both -1."
 }

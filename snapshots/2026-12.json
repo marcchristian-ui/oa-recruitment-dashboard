@@ -1,16 +1,16 @@
 {
   "totalOpen": 12,
-  "startOfMonth": 26,
+  "startOfMonth": 27,
   "startOfMonthRoles": 14,
   "additionalInMonth": 0,
   "additionalInMonthRoles": 0,
   "monthlyTarget": 14,
   "pipeline": {
-    "open": 10,
+    "open": 9,
     "forJobOffer": 1,
-    "ongoingContract": 1,
-    "offerAccepted": 5,
-    "started": 8,
+    "ongoingContract": 2,
+    "offerAccepted": 4,
+    "started": 10,
     "paused": 1
   },
   "pausedRoles": [
@@ -78,10 +78,10 @@
       "headcount": 1,
       "openedDate": "2026-10-09",
       "offerDate": "2026-10-23",
-      "startDate": "2026-12-10",
+      "startDate": "2026-12-03",
       "timeToHire": 14,
       "timeToFill": 51,
-      "stage": "Offer Accepted",
+      "stage": "Started",
       "type": "Ramp",
       "candidate": "Carla Ross Darwin",
       "jobHash": "Y676VV35",
@@ -221,6 +221,22 @@
       "candidate": "NORELIE D. VILLAR",
       "jobHash": "Y676VV35",
       "jobHC": 13
+    },
+    {
+      "client": "ADAUGEO MEDICAL GROUP",
+      "role": "PRE-BILLING",
+      "headcount": 1,
+      "openedDate": "2026-10-01",
+      "offerDate": "2026-11-09",
+      "startDate": "2026-12-03",
+      "timeToHire": null,
+      "timeToFill": null,
+      "stage": "Started",
+      "type": "Ramp",
+      "candidate": "Kenneth Ramos",
+      "jobHash": "5W8593W3",
+      "manatalMatchId": 139225719,
+      "candidateId": 169453644
     }
   ],
   "inOfferRoles": [
@@ -251,6 +267,19 @@
       "jobHash": "Y676VV35",
       "jobHC": 13,
       "startDate": "2026-12-10"
+    },
+    {
+      "client": "GAVBIZ LTD",
+      "role": "PART-TIME E-COMMERCE SPECIALIST",
+      "headcount": 1,
+      "openedDate": "2026-09-22",
+      "offerDate": "2026-12-04",
+      "startDate": null,
+      "stage": "Ongoing Contract",
+      "type": "Backfill",
+      "candidate": "Elgin Macadildig",
+      "jobHash": "5W8XW6R3",
+      "candidateId": 175250292
     }
   ],
   "withdrawals": [
@@ -301,7 +330,7 @@
       "opened": "2026-09-22",
       "days": 76,
       "type": "Backfill",
-      "status": "active",
+      "status": "won",
       "hash": "5W8XW6R3"
     },
     {
@@ -494,15 +523,6 @@
     ],
     "backfillJobs": [
       {
-        "role": "PART-TIME E-COMMERCE SPECIALIST",
-        "client": "GAVBIZ LTD",
-        "type": "Backfill",
-        "opened": "2026-09-22",
-        "days": 76,
-        "headcount": 1,
-        "hash": "5W8XW6R3"
-      },
-      {
         "role": "BILLING ANALYST",
         "client": "MIRION (NUCMED)",
         "type": "Backfill",
@@ -523,7 +543,7 @@
     ],
     "newLogoCount": 6,
     "rampCount": 16,
-    "backfillCount": 3
+    "backfillCount": 2
   },
   "aging": {
     "avgNewLogo": 25,
@@ -532,17 +552,8 @@
     "fresh": 4,
     "normal": 0,
     "aging": 2,
-    "critical": 2,
+    "critical": 1,
     "jobs": [
-      {
-        "role": "PART-TIME E-COMMERCE SPECIALIST",
-        "client": "GAVBIZ LTD",
-        "type": "Backfill",
-        "opened": "2026-09-22",
-        "days": 76,
-        "headcount": 1,
-        "hash": "5W8XW6R3"
-      },
       {
         "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION (2 of 7 HC still open)",
         "client": "ADAUGEO",
@@ -615,5 +626,5 @@
   "operationalHcStart": 280,
   "targetFormula": "5% of operational HC (start of Dec) — estimated 271 Nov SoM + 9 Nov starters = 280; no verified departures",
   "_generated": "2026-12-07",
-  "_note": "Dec 7 refresh (Day 7). Events since 12/3: (a) Joshua B. Cariño (DEMAND BRIDGE W3957Y66) auto-promoted OA->Started today per Chris-preserved startDate 2026-12-07; somCarryOver W3957Y66 status oa-pending-start->won. Pipeline: offerAccepted 6->5, started 7->8. (b) Juanito Jr. Capule (JCPS Sr RYW93R7R) withdrew from Job Offer 2026-12-04 (Manatal dropped_at); removed from inOfferRoles, added to withdrawals, role reopens. Pipeline: forJobOffer 2->1, open 9->10. (c) Elgin Macadildig (GAVBIZ 5W8XW6R3) moved CI->Ongoing Contract 2026-12-04 (new transition in-progress; role remains active, no HC impact yet since OC pending). (d) JERALD BRIONES new CE on Y676VV35 2026-12-04. (e) DAVE MERINO new CE on THATCHER 93V3V54Y 2026-12-07. Reconcile: open 10 + FJO 1 + OC 1 + OA 5 + Started 8 + Paused 1 = 26 = SoM 26 + Add 0 - 0 ClosedLost = 26. ALL preserved start dates respected. backfillCount 4->3 (Elgin OC counted via GAVBIZ which stays listed as backfillJob but 5W7984R3 also stays). Actually recount: 5W8XW6R3, Y677VVX5, 5W7984R3 = 3 backfill jobs (W3957Y66 removed since won)."
+  "_note": "Dec 7 refresh (Day 7). Events since 12/3: (a) Joshua B. Cariño (DEMAND BRIDGE W3957Y66) auto-promoted OA->Started today per Chris-preserved startDate 2026-12-07; somCarryOver W3957Y66 status oa-pending-start->won. Pipeline: offerAccepted 6->5, started 7->8. (b) Juanito Jr. Capule (JCPS Sr RYW93R7R) withdrew from Job Offer 2026-12-04 (Manatal dropped_at); removed from inOfferRoles, added to withdrawals, role reopens. Pipeline: forJobOffer 2->1, open 9->10. (c) Elgin Macadildig (GAVBIZ 5W8XW6R3) moved CI->Ongoing Contract 2026-12-04 (new transition in-progress; role remains active, no HC impact yet since OC pending). (d) JERALD BRIONES new CE on Y676VV35 2026-12-04. (e) DAVE MERINO new CE on THATCHER 93V3V54Y 2026-12-07. Reconcile: open 10 + FJO 1 + OC 1 + OA 5 + Started 8 + Paused 1 = 26 = SoM 26 + Add 0 - 0 ClosedLost = 26. ALL preserved start dates respected. backfillCount 4->3 (Elgin OC counted via GAVBIZ which stays listed as backfillJob but 5W7984R3 also stays). Actually recount: 5W8XW6R3, Y677VVX5, 5W7984R3 = 3 backfill jobs (W3957Y66 removed since won). · 2026-12-07 PATCH: Carla OA->Started 12-03; Kenneth Ramos added Started 12-03 (prev. in Oct/Nov wrongly); SoM 26->27. · 2026-12-07 PATCH: Elgin Macadildig GAVBIZ -> Ongoing Contract (open -1, OC +1); 5W8XW6R3 won."
 }

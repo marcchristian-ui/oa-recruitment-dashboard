@@ -1,6 +1,6 @@
 {
   "totalOpen": 12,
-  "startOfMonth": 30,
+  "startOfMonth": 29,
   "startOfMonthRoles": 11,
   "additionalInMonth": 6,
   "additionalInMonthRoles": 5,
@@ -10,7 +10,7 @@
     "forJobOffer": 0,
     "ongoingContract": 0,
     "offerAccepted": 11,
-    "started": 11,
+    "started": 10,
     "paused": 1
   },
   "pausedRoles": [
@@ -185,21 +185,6 @@
       "stage": "Started",
       "type": "Ramp",
       "candidate": "Patrich Walter L. Harris",
-      "jobHash": "Y676VV35",
-      "jobHC": 13
-    },
-    {
-      "client": "ADAUGEO",
-      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
-      "headcount": 1,
-      "openedDate": "2026-10-09",
-      "offerDate": "2026-10-23",
-      "startDate": "2026-11-25",
-      "timeToHire": 14,
-      "timeToFill": 47,
-      "stage": "Started",
-      "type": "Ramp",
-      "candidate": "Kenneth Ramos",
       "jobHash": "Y676VV35",
       "jobHC": 13
     },
@@ -776,5 +761,6 @@
   "activeRequisitionsRoles": 15,
   "operationalHcStart": 271,
   "targetFormula": "5% of operational HC (start of Nov)",
-  "_finalized": "2026-12-02 (end-of-month close-out)"
+  "_finalized": "2026-12-02 (end-of-month close-out)",
+  "_note": " · 2026-12-07 PATCH: removed Kenneth Ramos (actual start 2026-12-03, now in Dec); SoM & pipeline.started both -1."
 }
