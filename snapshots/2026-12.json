@@ -7,10 +7,10 @@
   "monthlyTarget": 14,
   "pipeline": {
     "open": 6,
-    "forJobOffer": 3,
-    "ongoingContract": 1,
-    "offerAccepted": 12,
-    "started": 2,
+    "forJobOffer": 2,
+    "ongoingContract": 0,
+    "offerAccepted": 6,
+    "started": 10,
     "paused": 1
   },
   "pausedRoles": [
@@ -96,7 +96,7 @@
       "startDate": "2026-12-03",
       "timeToHire": 14,
       "timeToFill": 55,
-      "stage": "Offer Accepted",
+      "stage": "Started",
       "type": "Ramp",
       "candidate": "JINO FERNANDEZ",
       "jobHash": "Y676VV35",
@@ -111,7 +111,7 @@
       "startDate": "2026-12-03",
       "timeToHire": 14,
       "timeToFill": 55,
-      "stage": "Offer Accepted",
+      "stage": "Started",
       "type": "Ramp",
       "candidate": "Renaliza B. Pavo",
       "jobHash": "Y676VV35",
@@ -126,7 +126,7 @@
       "startDate": "2026-12-03",
       "timeToHire": 14,
       "timeToFill": 55,
-      "stage": "Offer Accepted",
+      "stage": "Started",
       "type": "Ramp",
       "candidate": "John Paul Bucao Delaraga",
       "jobHash": "Y676VV35",
@@ -141,7 +141,7 @@
       "startDate": "2026-12-03",
       "timeToHire": 14,
       "timeToFill": 55,
-      "stage": "Offer Accepted",
+      "stage": "Started",
       "type": "Ramp",
       "candidate": "Mary Grace Vedana",
       "jobHash": "Y676VV35",
@@ -156,7 +156,7 @@
       "startDate": "2026-12-03",
       "timeToHire": 14,
       "timeToFill": 55,
-      "stage": "Offer Accepted",
+      "stage": "Started",
       "type": "Ramp",
       "candidate": "Braille Gonzales",
       "jobHash": "Y676VV35",
@@ -171,7 +171,7 @@
       "startDate": "2026-12-03",
       "timeToHire": 14,
       "timeToFill": 55,
-      "stage": "Offer Accepted",
+      "stage": "Started",
       "type": "Ramp",
       "candidate": "Mayce Besin Tomenio",
       "jobHash": "Y676VV35",
@@ -186,7 +186,7 @@
       "startDate": "2026-12-03",
       "timeToHire": 14,
       "timeToFill": 55,
-      "stage": "Offer Accepted",
+      "stage": "Started",
       "type": "Ramp",
       "candidate": "Nonelyn Alejandro",
       "jobHash": "Y676VV35",
@@ -201,7 +201,7 @@
       "startDate": "2026-12-07",
       "timeToHire": 13,
       "timeToFill": 31,
-      "stage": "Offer Accepted",
+      "stage": "Started",
       "type": "Backfill",
       "candidate": "Joshua B. Cariño",
       "jobHash": "W3957Y66",
@@ -237,22 +237,35 @@
       "jobHash": "5W8593W3",
       "manatalMatchId": 139225719,
       "candidateId": 169453644
-    }
-  ],
-  "inOfferRoles": [
+    },
+    {
+      "client": "ADAUGEO",
+      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
+      "headcount": 1,
+      "openedDate": "2026-10-09",
+      "offerDate": "2026-12-01",
+      "startDate": "2026-12-10",
+      "timeToHire": null,
+      "timeToFill": null,
+      "stage": "Offer Accepted",
+      "type": "Ramp",
+      "candidate": "Leilani D.P. Aguilar"
+    },
     {
       "client": "GAVBIZ LTD",
       "role": "PART-TIME E-COMMERCE SPECIALIST",
       "headcount": 1,
       "openedDate": "2026-09-22",
       "offerDate": "2026-12-04",
-      "startDate": null,
-      "stage": "For Job Offer",
+      "startDate": "2026-12-21",
+      "timeToHire": null,
+      "timeToFill": null,
+      "stage": "Offer Accepted",
       "type": "Backfill",
-      "candidate": "Elgin Macadildig",
-      "jobHash": "5W8XW6R3",
-      "candidateId": 175250292
-    },
+      "candidate": "Elgin Macadildig"
+    }
+  ],
+  "inOfferRoles": [
     {
       "client": "JCPS MECHANICAL",
       "role": "JUNIOR MECHANICAL BUILDING SERVICES ENGINEER",
@@ -278,21 +291,7 @@
       "jobHash": "5W783R6R"
     }
   ],
-  "ongoingContractRoles": [
-    {
-      "client": "ADAUGEO",
-      "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
-      "headcount": 1,
-      "openedDate": "2026-10-09",
-      "offerDate": "2026-12-01",
-      "stage": "Ongoing Contract",
-      "type": "Ramp",
-      "candidate": "Leilani D.P. Aguilar",
-      "jobHash": "Y676VV35",
-      "jobHC": 13,
-      "startDate": "2026-12-10"
-    }
-  ],
+  "ongoingContractRoles": [],
   "withdrawals": [
     {
       "client": "ADAUGEO",
@@ -695,5 +694,5 @@
   "operationalHcStart": 280,
   "targetFormula": "5% of operational HC (start of Dec) — estimated 271 Nov SoM + 9 Nov starters = 280; no verified departures",
   "_generated": "2026-12-07",
-  "_note": "Dec 7 refresh (Day 7). Events since 12/3: (a) Joshua B. Cariño (DEMAND BRIDGE W3957Y66) auto-promoted OA->Started today per Chris-preserved startDate 2026-12-07; somCarryOver W3957Y66 status oa-pending-start->won. Pipeline: offerAccepted 6->5, started 7->8. (b) Juanito Jr. Capule (JCPS Sr RYW93R7R) withdrew from Job Offer 2026-12-04 (Manatal dropped_at); removed from inOfferRoles, added to withdrawals, role reopens. Pipeline: forJobOffer 2->1, open 9->10. (c) Elgin Macadildig (GAVBIZ 5W8XW6R3) moved CI->Ongoing Contract 2026-12-04 (new transition in-progress; role remains active, no HC impact yet since OC pending). (d) JERALD BRIONES new CE on Y676VV35 2026-12-04. (e) DAVE MERINO new CE on THATCHER 93V3V54Y 2026-12-07. Reconcile: open 10 + FJO 1 + OC 1 + OA 5 + Started 8 + Paused 1 = 26 = SoM 26 + Add 0 - 0 ClosedLost = 26. ALL preserved start dates respected. backfillCount 4->3 (Elgin OC counted via GAVBIZ which stays listed as backfillJob but 5W7984R3 also stays). Actually recount: 5W8XW6R3, Y677VVX5, 5W7984R3 = 3 backfill jobs (W3957Y66 removed since won). · 2026-12-07 PATCH: Carla OA->Started 12-03; Kenneth Ramos added Started 12-03 (prev. in Oct/Nov wrongly); SoM 26->27. · 2026-12-07 PATCH: Elgin Macadildig GAVBIZ -> Ongoing Contract (open -1, OC +1); 5W8XW6R3 won. · 2026-12-07 PATCH: SoM=21 per Chris; THATCHER removed entirely (not SoM, not Additional). Pipeline open -1. · 2026-12-07 PATCH: added LINEAR LIGHTNING MIAMI (8XR683WV DRAFTER/AUTOCAD, 1 HC, new client logo) as Additional. Add=1, pipeline.open +1. · 2026-12-07 PATCH: full rebuild per Chris's 14-row authoritative roster. SoM=21/11, Add=1/1, Filled=2/1, Paused=1. · 2026-12-07 PATCH: SoM revised 21->24 HC / 13 roles (includes Filled + Paused pre-Dec slots); Add=1 (LINEAR LIGHTNING)."
+  "_note": "Dec 7 refresh (Day 7). Events since 12/3: (a) Joshua B. Cariño (DEMAND BRIDGE W3957Y66) auto-promoted OA->Started today per Chris-preserved startDate 2026-12-07; somCarryOver W3957Y66 status oa-pending-start->won. Pipeline: offerAccepted 6->5, started 7->8. (b) Juanito Jr. Capule (JCPS Sr RYW93R7R) withdrew from Job Offer 2026-12-04 (Manatal dropped_at); removed from inOfferRoles, added to withdrawals, role reopens. Pipeline: forJobOffer 2->1, open 9->10. (c) Elgin Macadildig (GAVBIZ 5W8XW6R3) moved CI->Ongoing Contract 2026-12-04 (new transition in-progress; role remains active, no HC impact yet since OC pending). (d) JERALD BRIONES new CE on Y676VV35 2026-12-04. (e) DAVE MERINO new CE on THATCHER 93V3V54Y 2026-12-07. Reconcile: open 10 + FJO 1 + OC 1 + OA 5 + Started 8 + Paused 1 = 26 = SoM 26 + Add 0 - 0 ClosedLost = 26. ALL preserved start dates respected. backfillCount 4->3 (Elgin OC counted via GAVBIZ which stays listed as backfillJob but 5W7984R3 also stays). Actually recount: 5W8XW6R3, Y677VVX5, 5W7984R3 = 3 backfill jobs (W3957Y66 removed since won). · 2026-12-07 PATCH: Carla OA->Started 12-03; Kenneth Ramos added Started 12-03 (prev. in Oct/Nov wrongly); SoM 26->27. · 2026-12-07 PATCH: Elgin Macadildig GAVBIZ -> Ongoing Contract (open -1, OC +1); 5W8XW6R3 won. · 2026-12-07 PATCH: SoM=21 per Chris; THATCHER removed entirely (not SoM, not Additional). Pipeline open -1. · 2026-12-07 PATCH: added LINEAR LIGHTNING MIAMI (8XR683WV DRAFTER/AUTOCAD, 1 HC, new client logo) as Additional. Add=1, pipeline.open +1. · 2026-12-07 PATCH: full rebuild per Chris's 14-row authoritative roster. SoM=21/11, Add=1/1, Filled=2/1, Paused=1. · 2026-12-07 PATCH: SoM revised 21->24 HC / 13 roles (includes Filled + Paused pre-Dec slots); Add=1 (LINEAR LIGHTNING). · 2026-12-07 PATCH #2: 7 Y676 Dec-3 cohort + Joshua Cariño -> Started/Filled; Leilani -> OA (not OC); Elgin -> OA (not FJO) start 2026-12-21."
 }
