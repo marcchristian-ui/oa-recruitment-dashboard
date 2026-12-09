@@ -1,5 +1,5 @@
 {
-  "totalOpen": 13,
+  "totalOpen": 6,
   "startOfMonth": 24,
   "startOfMonthRoles": 13,
   "additionalInMonth": 1,
@@ -331,7 +331,7 @@
       "type": "Ramp",
       "opened": "2026-09-02",
       "days": 96,
-      "status": "oa-pending-start"
+      "status": "won"
     },
     {
       "hash": "5W8XW6R3",
@@ -341,7 +341,7 @@
       "type": "Backfill",
       "opened": "2026-09-22",
       "days": 76,
-      "status": "active"
+      "status": "won"
     },
     {
       "hash": "5W8593W3",
@@ -371,7 +371,7 @@
       "type": "Ramp",
       "opened": "2026-10-09",
       "days": 59,
-      "status": "oa-pending-start"
+      "status": "won"
     },
     {
       "hash": "X97956W3",
@@ -401,7 +401,7 @@
       "type": "Backfill",
       "opened": "2026-11-06",
       "days": 31,
-      "status": "oa-pending-start"
+      "status": "won"
     },
     {
       "hash": "8XR33R4R",
@@ -411,7 +411,7 @@
       "type": "Ramp",
       "opened": "2026-10-05",
       "days": 63,
-      "status": "oa-pending-start"
+      "status": "won"
     },
     {
       "hash": "5W7984R3",
@@ -421,7 +421,7 @@
       "type": "Backfill",
       "opened": "2026-11-10",
       "days": 27,
-      "status": "oa-pending-start"
+      "status": "won"
     },
     {
       "hash": "RYW93R7R",
@@ -441,7 +441,7 @@
       "type": "New Requirement",
       "opened": "2026-11-19",
       "days": 18,
-      "status": "active"
+      "status": "won"
     },
     {
       "hash": "5W7984R3",
@@ -476,29 +476,13 @@
         "days": 0
       }
     ],
-    "rampCount": 7,
+    "rampCount": 3,
     "rampJobs": [
-      {
-        "jobHash": "X98R5V8R",
-        "client": "MIRION (NUCMED)",
-        "role": "BILLING ANALYST",
-        "headcount": 1,
-        "opened": "2026-09-02",
-        "days": 96
-      },
       {
         "jobHash": "V68579W6",
         "client": "PARISA WANG",
         "role": "CREATOR PARTNERSHIPS & PR COORDINATOR",
         "headcount": 2,
-        "opened": "2026-10-09",
-        "days": 59
-      },
-      {
-        "jobHash": "Y676VV35",
-        "client": "ADAUGEO",
-        "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
-        "headcount": 9,
         "opened": "2026-10-09",
         "days": 59
       },
@@ -511,40 +495,16 @@
         "days": 52
       },
       {
-        "jobHash": "8XR33R4R",
-        "client": "MIRION (NUCMED)",
-        "role": "BILLING ANALYST",
-        "headcount": 1,
-        "opened": "2026-10-05",
-        "days": 63
-      },
-      {
         "jobHash": "RYW93R7R",
         "client": "JCPS MECHANICAL",
         "role": "SENIOR MECHANICAL BUILDING SERVICES ENGINEER",
         "headcount": 1,
         "opened": "2026-11-19",
         "days": 18
-      },
-      {
-        "jobHash": "5W783R6R",
-        "client": "JCPS MECHANICAL",
-        "role": "JUNIOR MECHANICAL BUILDING SERVICES ENGINEER",
-        "headcount": 2,
-        "opened": "2026-11-19",
-        "days": 18
       }
     ],
-    "backfillCount": 4,
+    "backfillCount": 1,
     "backfillJobs": [
-      {
-        "jobHash": "5W8XW6R3",
-        "client": "GAVBIZ LTD",
-        "role": "PART-TIME E-COMMERCE SPECIALIST",
-        "headcount": 1,
-        "opened": "2026-09-22",
-        "days": 76
-      },
       {
         "jobHash": "93V3V54Y",
         "client": "THATCHER TECHNOLOGY GROUP",
@@ -552,45 +512,11 @@
         "headcount": 1,
         "opened": "2026-11-24",
         "days": 13
-      },
-      {
-        "jobHash": "W3957Y66",
-        "client": "DEMAND BRIDGE",
-        "role": "INTEGRATION ENGINEER",
-        "headcount": 1,
-        "opened": "2026-11-06",
-        "days": 31
-      },
-      {
-        "jobHash": "5W7984R3",
-        "client": "MIRION (NUCMED)",
-        "role": "BILLING ANALYST",
-        "headcount": 1,
-        "opened": "2026-11-10",
-        "days": 27
       }
     ]
   },
   "aging": {
     "jobs": [
-      {
-        "jobHash": "X98R5V8R",
-        "client": "MIRION (NUCMED)",
-        "role": "BILLING ANALYST",
-        "headcount": 1,
-        "openedDate": "2026-09-02",
-        "days": 96,
-        "type": "Ramp"
-      },
-      {
-        "jobHash": "5W8XW6R3",
-        "client": "GAVBIZ LTD",
-        "role": "PART-TIME E-COMMERCE SPECIALIST",
-        "headcount": 1,
-        "openedDate": "2026-09-22",
-        "days": 76,
-        "type": "Backfill"
-      },
       {
         "jobHash": "V68579W6",
         "client": "PARISA WANG",
@@ -599,15 +525,6 @@
         "openedDate": "2026-10-09",
         "days": 59,
         "type": "New Requirement"
-      },
-      {
-        "jobHash": "Y676VV35",
-        "client": "ADAUGEO",
-        "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION",
-        "headcount": 9,
-        "openedDate": "2026-10-09",
-        "days": 59,
-        "type": "Ramp"
       },
       {
         "jobHash": "X97956W3",
@@ -628,46 +545,10 @@
         "type": "Backfill"
       },
       {
-        "jobHash": "W3957Y66",
-        "client": "DEMAND BRIDGE",
-        "role": "INTEGRATION ENGINEER",
-        "headcount": 1,
-        "openedDate": "2026-11-06",
-        "days": 31,
-        "type": "Backfill"
-      },
-      {
-        "jobHash": "8XR33R4R",
-        "client": "MIRION (NUCMED)",
-        "role": "BILLING ANALYST",
-        "headcount": 1,
-        "openedDate": "2026-10-05",
-        "days": 63,
-        "type": "Ramp"
-      },
-      {
-        "jobHash": "5W7984R3",
-        "client": "MIRION (NUCMED)",
-        "role": "BILLING ANALYST",
-        "headcount": 1,
-        "openedDate": "2026-11-10",
-        "days": 27,
-        "type": "Backfill"
-      },
-      {
         "jobHash": "RYW93R7R",
         "client": "JCPS MECHANICAL",
         "role": "SENIOR MECHANICAL BUILDING SERVICES ENGINEER",
         "headcount": 1,
-        "openedDate": "2026-11-19",
-        "days": 18,
-        "type": "New Requirement"
-      },
-      {
-        "jobHash": "5W783R6R",
-        "client": "JCPS MECHANICAL",
-        "role": "JUNIOR MECHANICAL BUILDING SERVICES ENGINEER",
-        "headcount": 2,
         "openedDate": "2026-11-19",
         "days": 18,
         "type": "New Requirement"
@@ -682,10 +563,10 @@
         "type": "New Logo"
       }
     ],
-    "fresh": 5,
-    "normal": 1,
-    "aging": 3,
-    "critical": 3
+    "fresh": 3,
+    "normal": 0,
+    "aging": 2,
+    "critical": 0
   },
   "avgTimeToHire": 62,
   "avgTimeToFill": 62,
@@ -694,5 +575,5 @@
   "operationalHcStart": 280,
   "targetFormula": "5% of operational HC (start of Dec) — estimated 271 Nov SoM + 9 Nov starters = 280; no verified departures",
   "_generated": "2026-12-07",
-  "_note": "Dec 7 refresh (Day 7). Events since 12/3: (a) Joshua B. Cariño (DEMAND BRIDGE W3957Y66) auto-promoted OA->Started today per Chris-preserved startDate 2026-12-07; somCarryOver W3957Y66 status oa-pending-start->won. Pipeline: offerAccepted 6->5, started 7->8. (b) Juanito Jr. Capule (JCPS Sr RYW93R7R) withdrew from Job Offer 2026-12-04 (Manatal dropped_at); removed from inOfferRoles, added to withdrawals, role reopens. Pipeline: forJobOffer 2->1, open 9->10. (c) Elgin Macadildig (GAVBIZ 5W8XW6R3) moved CI->Ongoing Contract 2026-12-04 (new transition in-progress; role remains active, no HC impact yet since OC pending). (d) JERALD BRIONES new CE on Y676VV35 2026-12-04. (e) DAVE MERINO new CE on THATCHER 93V3V54Y 2026-12-07. Reconcile: open 10 + FJO 1 + OC 1 + OA 5 + Started 8 + Paused 1 = 26 = SoM 26 + Add 0 - 0 ClosedLost = 26. ALL preserved start dates respected. backfillCount 4->3 (Elgin OC counted via GAVBIZ which stays listed as backfillJob but 5W7984R3 also stays). Actually recount: 5W8XW6R3, Y677VVX5, 5W7984R3 = 3 backfill jobs (W3957Y66 removed since won). · 2026-12-07 PATCH: Carla OA->Started 12-03; Kenneth Ramos added Started 12-03 (prev. in Oct/Nov wrongly); SoM 26->27. · 2026-12-07 PATCH: Elgin Macadildig GAVBIZ -> Ongoing Contract (open -1, OC +1); 5W8XW6R3 won. · 2026-12-07 PATCH: SoM=21 per Chris; THATCHER removed entirely (not SoM, not Additional). Pipeline open -1. · 2026-12-07 PATCH: added LINEAR LIGHTNING MIAMI (8XR683WV DRAFTER/AUTOCAD, 1 HC, new client logo) as Additional. Add=1, pipeline.open +1. · 2026-12-07 PATCH: full rebuild per Chris's 14-row authoritative roster. SoM=21/11, Add=1/1, Filled=2/1, Paused=1. · 2026-12-07 PATCH: SoM revised 21->24 HC / 13 roles (includes Filled + Paused pre-Dec slots); Add=1 (LINEAR LIGHTNING). · 2026-12-07 PATCH #2: 7 Y676 Dec-3 cohort + Joshua Cariño -> Started/Filled; Leilani -> OA (not OC); Elgin -> OA (not FJO) start 2026-12-21."
+  "_note": "Dec 7 refresh (Day 7). Events since 12/3: (a) Joshua B. Cariño (DEMAND BRIDGE W3957Y66) auto-promoted OA->Started today per Chris-preserved startDate 2026-12-07; somCarryOver W3957Y66 status oa-pending-start->won. Pipeline: offerAccepted 6->5, started 7->8. (b) Juanito Jr. Capule (JCPS Sr RYW93R7R) withdrew from Job Offer 2026-12-04 (Manatal dropped_at); removed from inOfferRoles, added to withdrawals, role reopens. Pipeline: forJobOffer 2->1, open 9->10. (c) Elgin Macadildig (GAVBIZ 5W8XW6R3) moved CI->Ongoing Contract 2026-12-04 (new transition in-progress; role remains active, no HC impact yet since OC pending). (d) JERALD BRIONES new CE on Y676VV35 2026-12-04. (e) DAVE MERINO new CE on THATCHER 93V3V54Y 2026-12-07. Reconcile: open 10 + FJO 1 + OC 1 + OA 5 + Started 8 + Paused 1 = 26 = SoM 26 + Add 0 - 0 ClosedLost = 26. ALL preserved start dates respected. backfillCount 4->3 (Elgin OC counted via GAVBIZ which stays listed as backfillJob but 5W7984R3 also stays). Actually recount: 5W8XW6R3, Y677VVX5, 5W7984R3 = 3 backfill jobs (W3957Y66 removed since won). · 2026-12-07 PATCH: Carla OA->Started 12-03; Kenneth Ramos added Started 12-03 (prev. in Oct/Nov wrongly); SoM 26->27. · 2026-12-07 PATCH: Elgin Macadildig GAVBIZ -> Ongoing Contract (open -1, OC +1); 5W8XW6R3 won. · 2026-12-07 PATCH: SoM=21 per Chris; THATCHER removed entirely (not SoM, not Additional). Pipeline open -1. · 2026-12-07 PATCH: added LINEAR LIGHTNING MIAMI (8XR683WV DRAFTER/AUTOCAD, 1 HC, new client logo) as Additional. Add=1, pipeline.open +1. · 2026-12-07 PATCH: full rebuild per Chris's 14-row authoritative roster. SoM=21/11, Add=1/1, Filled=2/1, Paused=1. · 2026-12-07 PATCH: SoM revised 21->24 HC / 13 roles (includes Filled + Paused pre-Dec slots); Add=1 (LINEAR LIGHTNING). · 2026-12-07 PATCH #2: 7 Y676 Dec-3 cohort + Joshua Cariño -> Started/Filled; Leilani -> OA (not OC); Elgin -> OA (not FJO) start 2026-12-21. · 2026-12-09 PATCH: Open cleanup - flipped 7 somCarryOver entries from active/oa-pending-start to won (JCPS Jr FJO, GAVBIZ Elgin OA, DEMAND BRIDGE Joshua Started, Y676 9HC won, 3 MIRION BILLING OA). Rebuilt aging.jobs and business.*Jobs to match truly-open HC. True Open now 6 HC across 5 roles."
 }
