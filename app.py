@@ -31,7 +31,7 @@ PAYLOAD_CACHE_MAX_AGE_HOURS = 48
 
 # Build marker — bumping this forces Streamlit Cloud to restart the container
 # on the next push, which flushes _load_cached_payload for all active sessions.
-_BUILD_MARKER = "2026-12-09-thatcher-paused"
+_BUILD_MARKER = "2026-12-15-day15-sweep"
 
 @st.cache_data(ttl=600, show_spinner=False)
 def _load_cached_payload(mtime_key: float):

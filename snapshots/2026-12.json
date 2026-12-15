@@ -9,8 +9,8 @@
     "open": 5,
     "forJobOffer": 0,
     "ongoingContract": 1,
-    "offerAccepted": 7,
-    "started": 10,
+    "offerAccepted": 3,
+    "started": 14,
     "paused": 2
   },
   "pausedRoles": [
@@ -46,7 +46,7 @@
       "startDate": "2026-12-14",
       "timeToHire": 90,
       "timeToFill": 103,
-      "stage": "Offer Accepted",
+      "stage": "Started",
       "type": "Ramp",
       "candidate": "Benedict Rion Rivera",
       "jobHash": "X98R5V8R",
@@ -61,7 +61,7 @@
       "startDate": "2026-12-14",
       "timeToHire": 35,
       "timeToFill": 48,
-      "stage": "Offer Accepted",
+      "stage": "Started",
       "type": "Ramp",
       "candidate": "MARK ESCAT",
       "jobHash": "8XR33R4R",
@@ -226,7 +226,7 @@
       "startDate": "2026-12-10",
       "timeToHire": 53,
       "timeToFill": 62,
-      "stage": "Offer Accepted",
+      "stage": "Started",
       "type": "Ramp",
       "candidate": "NORELIE D. VILLAR",
       "jobHash": "Y676VV35",
@@ -256,8 +256,8 @@
       "offerDate": "2026-12-01",
       "startDate": "2026-12-10",
       "timeToHire": null,
-      "timeToFill": null,
-      "stage": "Offer Accepted",
+      "timeToFill": 62,
+      "stage": "Started",
       "type": "Ramp",
       "candidate": "Leilani D.P. Aguilar"
     },
@@ -342,7 +342,7 @@
       "headcount": 1,
       "type": "Ramp",
       "opened": "2026-09-02",
-      "days": 96,
+      "days": 104,
       "status": "won"
     },
     {
@@ -352,7 +352,7 @@
       "headcount": 1,
       "type": "Backfill",
       "opened": "2026-09-22",
-      "days": 76,
+      "days": 84,
       "status": "won"
     },
     {
@@ -362,7 +362,7 @@
       "headcount": 2,
       "type": "Ramp",
       "opened": "2026-10-06",
-      "days": 62,
+      "days": 70,
       "status": "won"
     },
     {
@@ -372,7 +372,7 @@
       "headcount": 2,
       "type": "New Requirement",
       "opened": "2026-10-09",
-      "days": 59,
+      "days": 67,
       "status": "active"
     },
     {
@@ -382,7 +382,7 @@
       "headcount": 9,
       "type": "Ramp",
       "opened": "2026-10-09",
-      "days": 59,
+      "days": 67,
       "status": "won"
     },
     {
@@ -392,7 +392,7 @@
       "headcount": 1,
       "type": "Ramp",
       "opened": "2026-10-16",
-      "days": 52,
+      "days": 60,
       "status": "active"
     },
     {
@@ -402,7 +402,7 @@
       "headcount": 1,
       "type": "Backfill",
       "opened": "2026-11-24",
-      "days": 13,
+      "days": 21,
       "status": "paused"
     },
     {
@@ -412,7 +412,7 @@
       "headcount": 1,
       "type": "Backfill",
       "opened": "2026-11-06",
-      "days": 31,
+      "days": 39,
       "status": "won"
     },
     {
@@ -422,7 +422,7 @@
       "headcount": 1,
       "type": "Ramp",
       "opened": "2026-10-05",
-      "days": 63,
+      "days": 71,
       "status": "won"
     },
     {
@@ -432,7 +432,7 @@
       "headcount": 1,
       "type": "Backfill",
       "opened": "2026-11-10",
-      "days": 27,
+      "days": 35,
       "status": "won"
     },
     {
@@ -442,7 +442,7 @@
       "headcount": 1,
       "type": "New Requirement",
       "opened": "2026-11-19",
-      "days": 18,
+      "days": 26,
       "status": "active"
     },
     {
@@ -452,7 +452,7 @@
       "headcount": 2,
       "type": "New Requirement",
       "opened": "2026-11-19",
-      "days": 18,
+      "days": 26,
       "status": "won"
     },
     {
@@ -462,7 +462,7 @@
       "headcount": 1,
       "type": "Backfill",
       "opened": "2026-11-23",
-      "days": 14,
+      "days": 22,
       "status": "paused"
     },
     {
@@ -472,7 +472,7 @@
       "headcount": 1,
       "type": "New Logo",
       "opened": "2026-12-07",
-      "days": 0,
+      "days": 8,
       "status": "active"
     }
   ],
@@ -485,7 +485,7 @@
         "role": "DRAFTER / AUTOCAD SPECIALIST",
         "headcount": 1,
         "opened": "2026-12-07",
-        "days": 0
+        "days": 8
       }
     ],
     "rampCount": 3,
@@ -496,7 +496,7 @@
         "role": "CREATOR PARTNERSHIPS & PR COORDINATOR",
         "headcount": 2,
         "opened": "2026-10-09",
-        "days": 59
+        "days": 67
       },
       {
         "jobHash": "X97956W3",
@@ -504,7 +504,7 @@
         "role": "SENIOR SOCIAL MEDIA MARKETING SPECIALIST",
         "headcount": 1,
         "opened": "2026-10-16",
-        "days": 52
+        "days": 60
       },
       {
         "jobHash": "RYW93R7R",
@@ -512,7 +512,7 @@
         "role": "SENIOR MECHANICAL BUILDING SERVICES ENGINEER",
         "headcount": 1,
         "opened": "2026-11-19",
-        "days": 18
+        "days": 26
       }
     ],
     "backfillCount": 0,
@@ -526,7 +526,7 @@
         "role": "CREATOR PARTNERSHIPS & PR COORDINATOR",
         "headcount": 2,
         "openedDate": "2026-10-09",
-        "days": 59,
+        "days": 67,
         "type": "New Requirement"
       },
       {
@@ -535,7 +535,7 @@
         "role": "SENIOR SOCIAL MEDIA MARKETING SPECIALIST",
         "headcount": 1,
         "openedDate": "2026-10-16",
-        "days": 52,
+        "days": 60,
         "type": "Ramp"
       },
       {
@@ -544,7 +544,7 @@
         "role": "SENIOR MECHANICAL BUILDING SERVICES ENGINEER",
         "headcount": 1,
         "openedDate": "2026-11-19",
-        "days": 18,
+        "days": 26,
         "type": "New Requirement"
       },
       {
@@ -553,21 +553,21 @@
         "role": "DRAFTER / AUTOCAD SPECIALIST",
         "headcount": 1,
         "openedDate": "2026-12-07",
-        "days": 0,
+        "days": 8,
         "type": "New Logo"
       }
     ],
     "fresh": 2,
     "normal": 0,
-    "aging": 3,
-    "critical": 0
+    "aging": 1,
+    "critical": 2
   },
-  "avgTimeToHire": 62,
-  "avgTimeToFill": 62,
+  "avgTimeToHire": 25,
+  "avgTimeToFill": 57,
   "activeRequisitions": 25,
   "activeRequisitionsRoles": 13,
   "operationalHcStart": 280,
   "targetFormula": "5% of operational HC (start of Dec) — estimated 271 Nov SoM + 9 Nov starters = 280; no verified departures",
-  "_generated": "2026-12-07",
-  "_note": "Dec 7 refresh (Day 7). Events since 12/3: (a) Joshua B. Cariño (DEMAND BRIDGE W3957Y66) auto-promoted OA->Started today per Chris-preserved startDate 2026-12-07; somCarryOver W3957Y66 status oa-pending-start->won. Pipeline: offerAccepted 6->5, started 7->8. (b) Juanito Jr. Capule (JCPS Sr RYW93R7R) withdrew from Job Offer 2026-12-04 (Manatal dropped_at); removed from inOfferRoles, added to withdrawals, role reopens. Pipeline: forJobOffer 2->1, open 9->10. (c) Elgin Macadildig (GAVBIZ 5W8XW6R3) moved CI->Ongoing Contract 2026-12-04 (new transition in-progress; role remains active, no HC impact yet since OC pending). (d) JERALD BRIONES new CE on Y676VV35 2026-12-04. (e) DAVE MERINO new CE on THATCHER 93V3V54Y 2026-12-07. Reconcile: open 10 + FJO 1 + OC 1 + OA 5 + Started 8 + Paused 1 = 26 = SoM 26 + Add 0 - 0 ClosedLost = 26. ALL preserved start dates respected. backfillCount 4->3 (Elgin OC counted via GAVBIZ which stays listed as backfillJob but 5W7984R3 also stays). Actually recount: 5W8XW6R3, Y677VVX5, 5W7984R3 = 3 backfill jobs (W3957Y66 removed since won). · 2026-12-07 PATCH: Carla OA->Started 12-03; Kenneth Ramos added Started 12-03 (prev. in Oct/Nov wrongly); SoM 26->27. · 2026-12-07 PATCH: Elgin Macadildig GAVBIZ -> Ongoing Contract (open -1, OC +1); 5W8XW6R3 won. · 2026-12-07 PATCH: SoM=21 per Chris; THATCHER removed entirely (not SoM, not Additional). Pipeline open -1. · 2026-12-07 PATCH: added LINEAR LIGHTNING MIAMI (8XR683WV DRAFTER/AUTOCAD, 1 HC, new client logo) as Additional. Add=1, pipeline.open +1. · 2026-12-07 PATCH: full rebuild per Chris's 14-row authoritative roster. SoM=21/11, Add=1/1, Filled=2/1, Paused=1. · 2026-12-07 PATCH: SoM revised 21->24 HC / 13 roles (includes Filled + Paused pre-Dec slots); Add=1 (LINEAR LIGHTNING). · 2026-12-07 PATCH #2: 7 Y676 Dec-3 cohort + Joshua Cariño -> Started/Filled; Leilani -> OA (not OC); Elgin -> OA (not FJO) start 2026-12-21. · 2026-12-09 PATCH: Open cleanup - flipped 7 somCarryOver entries from active/oa-pending-start to won (JCPS Jr FJO, GAVBIZ Elgin OA, DEMAND BRIDGE Joshua Started, Y676 9HC won, 3 MIRION BILLING OA). Rebuilt aging.jobs and business.*Jobs to match truly-open HC. True Open now 6 HC across 5 roles. · 2026-12-09 PATCH: JCPS Jr 5W783R6R progression - Jasper Emil Buquis FJO->OC; Lester Josef Suarez (prev placeholder) FJO->OA. · 2026-12-09 PATCH: THATCHER 93V3V54Y paused per client request. Pipeline open 6->5, paused 1->2. Removed from aging/business."
+  "_generated": "2026-12-15",
+  "_note": "Dec 7 refresh (Day 7). Events since 12/3: (a) Joshua B. Cariño (DEMAND BRIDGE W3957Y66) auto-promoted OA->Started today per Chris-preserved startDate 2026-12-07; somCarryOver W3957Y66 status oa-pending-start->won. Pipeline: offerAccepted 6->5, started 7->8. (b) Juanito Jr. Capule (JCPS Sr RYW93R7R) withdrew from Job Offer 2026-12-04 (Manatal dropped_at); removed from inOfferRoles, added to withdrawals, role reopens. Pipeline: forJobOffer 2->1, open 9->10. (c) Elgin Macadildig (GAVBIZ 5W8XW6R3) moved CI->Ongoing Contract 2026-12-04 (new transition in-progress; role remains active, no HC impact yet since OC pending). (d) JERALD BRIONES new CE on Y676VV35 2026-12-04. (e) DAVE MERINO new CE on THATCHER 93V3V54Y 2026-12-07. Reconcile: open 10 + FJO 1 + OC 1 + OA 5 + Started 8 + Paused 1 = 26 = SoM 26 + Add 0 - 0 ClosedLost = 26. ALL preserved start dates respected. backfillCount 4->3 (Elgin OC counted via GAVBIZ which stays listed as backfillJob but 5W7984R3 also stays). Actually recount: 5W8XW6R3, Y677VVX5, 5W7984R3 = 3 backfill jobs (W3957Y66 removed since won). · 2026-12-07 PATCH: Carla OA->Started 12-03; Kenneth Ramos added Started 12-03 (prev. in Oct/Nov wrongly); SoM 26->27. · 2026-12-07 PATCH: Elgin Macadildig GAVBIZ -> Ongoing Contract (open -1, OC +1); 5W8XW6R3 won. · 2026-12-07 PATCH: SoM=21 per Chris; THATCHER removed entirely (not SoM, not Additional). Pipeline open -1. · 2026-12-07 PATCH: added LINEAR LIGHTNING MIAMI (8XR683WV DRAFTER/AUTOCAD, 1 HC, new client logo) as Additional. Add=1, pipeline.open +1. · 2026-12-07 PATCH: full rebuild per Chris's 14-row authoritative roster. SoM=21/11, Add=1/1, Filled=2/1, Paused=1. · 2026-12-07 PATCH: SoM revised 21->24 HC / 13 roles (includes Filled + Paused pre-Dec slots); Add=1 (LINEAR LIGHTNING). · 2026-12-07 PATCH #2: 7 Y676 Dec-3 cohort + Joshua Cariño -> Started/Filled; Leilani -> OA (not OC); Elgin -> OA (not FJO) start 2026-12-21. · 2026-12-09 PATCH: Open cleanup - flipped 7 somCarryOver entries from active/oa-pending-start to won (JCPS Jr FJO, GAVBIZ Elgin OA, DEMAND BRIDGE Joshua Started, Y676 9HC won, 3 MIRION BILLING OA). Rebuilt aging.jobs and business.*Jobs to match truly-open HC. True Open now 6 HC across 5 roles. · 2026-12-09 PATCH: JCPS Jr 5W783R6R progression - Jasper Emil Buquis FJO->OC; Lester Josef Suarez (prev placeholder) FJO->OA. · 2026-12-09 PATCH: THATCHER 93V3V54Y paused per client request. Pipeline open 6->5, paused 1->2. Removed from aging/business. · 2026-12-15 PATCH Day 15 sweep: auto-promoted 4 OA->Started (Benedict/MARK start 12-14, NORELIE/Leilani start 12-10). Pipeline OA 7->3, Started 10->14. Aging days recomputed to today. Reconciles 25=24+1-0. Preserved: THATCHER+C3 paused, Elgin 12-21, Clariza/Lester 2027-01-07, Jasper OC."
 }

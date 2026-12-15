@@ -1,32 +1,27 @@
 {
-  "_generated": "2026-12-07",
-  "_note": "Dec 7 2026 refresh (Day 7 Dec). Delta from 12/3: (a) Elgin Macadildig (GAVBIZ 5W8XW6R3) CI->Ongoing Contract 2026-12-04 — new HC transition; (b) JERALD BRIONES (ADAUGEO Y676VV35) new Client Endorsement 2026-12-04; (c) DAVE MERINO (THATCHER 93V3V54Y) new Client Endorsement 2026-12-07; (d) Juanito Jr. Capule (JCPS Sr RYW93R7R) WITHDREW from Job Offer 2026-12-04 — role reopened; (e) Joshua B. Cariño (DEMAND BRIDGE W3957Y66) auto-promoted OA->Started today per preserved start date 2026-12-07; (f) THATCHER funnel populated (24 II + 2 CE); (g) PARISA II refreshed to Manatal current (Bernadette dropped, John Paolo CI dropped); (h) MIRION 5W7984R3 II refreshed (WOWIE/RUCEL/JUDIE dropped; new: Czar Dollente, KIAN CONSORTE, CYRILLE CIFRA); (i) JCPS Jr II trimmed to 3 (Jerico/John Edward dropped, Melchor moved to Sr role); (j) JCPS Sr II expanded (Jayrrald, Leofil, Melencio, Anthony Floyd added); (k) MIRION Y677VVX5 refreshed (Maria Concepcion + FRELYN dropped; Khaella Torres at CI).",
+  "_generated": "2026-12-15",
+  "_note": "Dec 15 Day 15 refresh. Auto-promoted 4 OA->Started (Benedict/MARK start 12-14, NORELIE/Leilani start 12-10). Days bumped to Dec 15. Preserved: Clariza/Lester 2027-01-07 OA, Elgin 12-21 OA, Jasper OC, THATCHER+C3 paused.",
   "roles": [
     {
       "client": "MIRION (NUCMED)",
       "role": "BILLING ANALYST (SoM carryover — Benedict OA start 12/14)",
       "hc": 1,
       "opened": "2026-09-02",
-      "days": 96,
+      "days": 104,
       "type": "Ramp",
       "initialInterview": [],
       "clientEndorsement": [],
       "clientInterview": [],
       "jobOffer": [],
       "ongoingContract": [],
-      "offerAccepted": [
-        {
-          "name": "Benedict Rion Rivera",
-          "movedAt": "2026-12-01"
-        }
-      ]
+      "offerAccepted": []
     },
     {
       "client": "GAVBIZ LTD",
       "role": "PART-TIME E-COMMERCE SPECIALIST (Elgin OC 12/4)",
       "hc": 1,
       "opened": "2026-09-22",
-      "days": 76,
+      "days": 84,
       "type": "Backfill",
       "initialInterview": [
         {
@@ -67,7 +62,7 @@
       "role": "HUBSPOT CRM COORDINATOR (PAUSED — on hold)",
       "hc": 1,
       "opened": "2026-09-23",
-      "days": 75,
+      "days": 83,
       "type": "Ramp",
       "initialInterview": [
         {
@@ -107,7 +102,7 @@
       "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION (2 of 7 HC open)",
       "hc": 2,
       "opened": "2026-10-06",
-      "days": 62,
+      "days": 70,
       "type": "Ramp",
       "initialInterview": [],
       "clientEndorsement": [],
@@ -121,7 +116,7 @@
       "role": "CREATOR PARTNERSHIPS & PR COORDINATOR",
       "hc": 2,
       "opened": "2026-10-09",
-      "days": 59,
+      "days": 67,
       "type": "New Logo",
       "initialInterview": [
         {
@@ -144,7 +139,7 @@
       "role": "CLINIC REFERRAL & PRIOR AUTHORIZATION (Leilani OC, Carla+NORELIE OA 12/10, 7 Started 12/3, Jerald new CE 12/4)",
       "hc": 13,
       "opened": "2026-10-09",
-      "days": 59,
+      "days": 67,
       "type": "Ramp",
       "initialInterview": [],
       "clientEndorsement": [
@@ -165,10 +160,6 @@
         {
           "name": "CARLA ROSS DARWIN",
           "movedAt": "2026-11-09"
-        },
-        {
-          "name": "NORELIE D. VILLAR",
-          "movedAt": "2026-12-02"
         }
       ]
     },
@@ -177,7 +168,7 @@
       "role": "SOCIAL MEDIA SPECIALIST & COPYWRITER (all 3 CE candidates dropped 12/2)",
       "hc": 1,
       "opened": "2026-10-16",
-      "days": 52,
+      "days": 60,
       "type": "Ramp",
       "initialInterview": [],
       "clientEndorsement": [],
@@ -191,26 +182,21 @@
       "role": "BILLING ANALYST (SoM carryover — MARK ESCAT OA start 12/14)",
       "hc": 1,
       "opened": "2026-10-27",
-      "days": 41,
+      "days": 49,
       "type": "Ramp",
       "initialInterview": [],
       "clientEndorsement": [],
       "clientInterview": [],
       "jobOffer": [],
       "ongoingContract": [],
-      "offerAccepted": [
-        {
-          "name": "MARK ESCAT",
-          "movedAt": "2026-12-01"
-        }
-      ]
+      "offerAccepted": []
     },
     {
       "client": "DEMAND BRIDGE",
       "role": "INTEGRATION ENGINEER (Joshua started 12/7)",
       "hc": 1,
       "opened": "2026-11-06",
-      "days": 31,
+      "days": 39,
       "type": "Backfill",
       "initialInterview": [],
       "clientEndorsement": [],
@@ -224,7 +210,7 @@
       "role": "BILLING ANALYST (req 5W7984R3 — Clariza OA start 2027-01-07)",
       "hc": 1,
       "opened": "2026-11-10",
-      "days": 27,
+      "days": 35,
       "type": "Backfill",
       "initialInterview": [
         {
@@ -256,7 +242,7 @@
       "role": "JUNIOR MECHANICAL BUILDING SERVICES ENGINEER (Jasper JO 12/3)",
       "hc": 2,
       "opened": "2026-11-18",
-      "days": 19,
+      "days": 27,
       "type": "New Logo",
       "initialInterview": [
         {
@@ -298,7 +284,7 @@
       "role": "SENIOR MECHANICAL BUILDING SERVICES ENGINEER (Juanito withdrew JO 12/4, role reopened)",
       "hc": 1,
       "opened": "2026-11-19",
-      "days": 18,
+      "days": 26,
       "type": "New Logo",
       "initialInterview": [
         {
@@ -333,7 +319,7 @@
       "role": "BILLING ANALYST (backfill — opened 11/20)",
       "hc": 1,
       "opened": "2026-11-20",
-      "days": 17,
+      "days": 25,
       "type": "Backfill",
       "initialInterview": [],
       "clientEndorsement": [],
@@ -352,7 +338,7 @@
       "role": "CLIENT CARE AI SPECIALIST",
       "hc": 1,
       "opened": "2026-12-02",
-      "days": 5,
+      "days": 13,
       "type": "New Logo",
       "initialInterview": [
         {
